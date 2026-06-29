@@ -1,0 +1,4717 @@
+canonical_identifier: bkk:krp/KR3eu001/v1
+canonical_location: https://kanripo.org/bkk/KR3eu001/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 普濟方·嬰孩門
+  identifiers:
+    krp: KR3eu001
+  tags:
+    kr-categories: KR3eu
+    tls-dates: dat04250
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eu001.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 358, filename: KR3eu001_358.yaml, hash: 'sha256:41db571442e34b396512f08688dfeda5de4a82a1bc239d33b37d5d9679a1b8ad'}
+  - {seq: 359, filename: KR3eu001_359.yaml, hash: 'sha256:2155e54e980ad8ee62134965e1e3a2a8e4fdf486ed9a04bb477027b2c23bf7bd'}
+  - {seq: 360, filename: KR3eu001_360.yaml, hash: 'sha256:2413166a8b53db63aea7987c5c577aaad152a3f2d8c8a59e460b618d1158758e'}
+  - {seq: 361, filename: KR3eu001_361.yaml, hash: 'sha256:107221a42a9525de19d137d8d31e593ad06482a5a3bfba53717a61243517921d'}
+  - {seq: 362, filename: KR3eu001_362.yaml, hash: 'sha256:489272c2b3165bb790a4dbccf621e859f1a0e9e6b1dbfc8a00b29c0e7ffa52c7'}
+  - {seq: 363, filename: KR3eu001_363.yaml, hash: 'sha256:de92dca48a34cf04f7a66873d3b6882cbb3bf45b6966ec5bf6c172e85723d437'}
+  - {seq: 364, filename: KR3eu001_364.yaml, hash: 'sha256:a33e8aca93e58d4aefea583c5f393b549a1b35c6ff7870ea57f91a5af03a5fd8'}
+  - {seq: 365, filename: KR3eu001_365.yaml, hash: 'sha256:e8c754184fdb3a9d1d347fb9cebae5bec2d68bcd8f124b042d985f2b9bbb1ed1'}
+  - {seq: 366, filename: KR3eu001_366.yaml, hash: 'sha256:8741b940d20a94ad07f9262a60c7d19bc334a84ae42dd8f8545aa3c04b9fce31'}
+  - {seq: 367, filename: KR3eu001_367.yaml, hash: 'sha256:03ab089c902ff0c214aac359dd8a789d4a25257fad93094faf7a8691818a6f15'}
+  - {seq: 368, filename: KR3eu001_368.yaml, hash: 'sha256:341d7baa3739b327551ea4792437e0e4e3fcd993ac3a9bf43a3b5067544c2508'}
+  - {seq: 369, filename: KR3eu001_369.yaml, hash: 'sha256:6893e3f86efad1d4ecb84f8f89d947e4d09debf87d43fb8c5d3e7bd0711f628b'}
+  - {seq: 370, filename: KR3eu001_370.yaml, hash: 'sha256:d9b5972b4ef28fe433de21abd849d7262cf93d59807f0a9c1fed13b3cd9657c5'}
+  - {seq: 371, filename: KR3eu001_371.yaml, hash: 'sha256:59930b1f37046ef6f85c7d4cdbbe9ef5937abded957e8f0892a4bc97e35a9c46'}
+  - {seq: 372, filename: KR3eu001_372.yaml, hash: 'sha256:281df600e56bebdac8b547284d2462d6f700313a2ef8dab5097802081627b2dc'}
+  - {seq: 373, filename: KR3eu001_373.yaml, hash: 'sha256:b63abaf5469084c5e0f2b9c53489b10f9f36c34a7b03bbcaeba5aab6045f4c9c'}
+  - {seq: 374, filename: KR3eu001_374.yaml, hash: 'sha256:cd5b03e3e8365f4a746715b82a09c0f0f0b30a59221af5d8c1fcab514e6bef0a'}
+  - {seq: 375, filename: KR3eu001_375.yaml, hash: 'sha256:800bae2f4f7bb306421d973465b138d440fb7d7fb82f325933e9857b4a1329cb'}
+  - {seq: 376, filename: KR3eu001_376.yaml, hash: 'sha256:a58d82cb54f2f7dd9f806d7f130d5b92bb7a1b6d304794eefbe93bb60cfe6a8b'}
+  - {seq: 377, filename: KR3eu001_377.yaml, hash: 'sha256:7acd0611ebecf23b4fc40128181bdf0bacf83fcef686311e7cd9e966c298280e'}
+  - {seq: 378, filename: KR3eu001_378.yaml, hash: 'sha256:848c8cb405f7588fd06919e539c2cb407b52aa54f28a571be72002bf38758335'}
+  - {seq: 379, filename: KR3eu001_379.yaml, hash: 'sha256:5593d160cf9e0ba572a28492ff170111b448a3550203fc57ff1b756052b2a9d9'}
+  - {seq: 380, filename: KR3eu001_380.yaml, hash: 'sha256:8c3e12909909bf09c35c85903494a301874f92a7c73e63f6db802912fb75f772'}
+  - {seq: 381, filename: KR3eu001_381.yaml, hash: 'sha256:ea6838180ea0e717e64e9651ca07df4da29cd0abe8b6938b6ffde3b46d6f980a'}
+  - {seq: 382, filename: KR3eu001_382.yaml, hash: 'sha256:c87cc23de4e98efda00e635bf542b5a64b47a2c9ec7e4a94486f13e81f8cf0d0'}
+  - {seq: 383, filename: KR3eu001_383.yaml, hash: 'sha256:22bd5ce3fc7ffe94d3acc6ada604785484c18f6c230c720c36eb37631e0dd1af'}
+  - {seq: 384, filename: KR3eu001_384.yaml, hash: 'sha256:77af26f8ce07137fb9d95acc577e0ac208d32f5dba1bdee8ead9cd6b7750cd6f'}
+  - {seq: 385, filename: KR3eu001_385.yaml, hash: 'sha256:8c6c42a14e82a455e868b8751fbf1fe7fd47b2adc3199f8bde987c128baf7d64'}
+  - {seq: 386, filename: KR3eu001_386.yaml, hash: 'sha256:ff5c34a419a2287ee8bc7bfdb1f41631d96f68c066b2c7e859c9c4250608a027'}
+  - {seq: 387, filename: KR3eu001_387.yaml, hash: 'sha256:7b89fa96b8611521426cfa8c285d5cda2704ec1fb2b675d6ea8f39ec1e9f56d6'}
+  - {seq: 388, filename: KR3eu001_388.yaml, hash: 'sha256:58da5282b543fcf6c2b6fba39f6116410eb34a7569fcba1ac2d105839e31c5d1'}
+  - {seq: 389, filename: KR3eu001_389.yaml, hash: 'sha256:01e738aa929237c9ce8a29e7b1a4fcfc68547786fcbf421f2d78c161b31a78c0'}
+  - {seq: 390, filename: KR3eu001_390.yaml, hash: 'sha256:5b2e7d638f6281fac0ce153d945e680e47087cc06e80fe2479b0452cddde7b46'}
+  - {seq: 391, filename: KR3eu001_391.yaml, hash: 'sha256:897e55e3c1d1867f93fbf08d23887a19723a0209191372d0f4402c2265204c5f'}
+  - {seq: 392, filename: KR3eu001_392.yaml, hash: 'sha256:669cab14e2fef9d30194d9d1ca0efe678c3a4747800e67e9ee6a10d59947a253'}
+  - {seq: 393, filename: KR3eu001_393.yaml, hash: 'sha256:c528dee17a887b02e8da69fd9625abe2b0fa9f019e69002e5fa92d675d8c49b3'}
+  - {seq: 394, filename: KR3eu001_394.yaml, hash: 'sha256:bce899b645bb99d80dca3d7cef32710471e22e40d830d24810718a8f5b93f0e4'}
+  - {seq: 395, filename: KR3eu001_395.yaml, hash: 'sha256:e84f6b9203c2830fc815ddf7107fc58c557b09a0dd0a52017ad36bae3fe56cbd'}
+  - {seq: 396, filename: KR3eu001_396.yaml, hash: 'sha256:3e885e9831f7c3c9e20a7a66d0b3f5ba9fdc690600be1b8f07fd3b3f12cbf54a'}
+  - {seq: 397, filename: KR3eu001_397.yaml, hash: 'sha256:d2f8ebf5e8c8864a2ff79f6a4675c6006bdab816ca41dd3c8135de3084c6407b'}
+  - {seq: 398, filename: KR3eu001_398.yaml, hash: 'sha256:e201c8fb7c8225c7f7725e397c13d5b98c391bad87931bf870a6dc592dcddcad'}
+  - {seq: 399, filename: KR3eu001_399.yaml, hash: 'sha256:8de02368b3a240cc58cbcb2af62e8912ab033d314f8bb9b5189ac0451852167a'}
+  - {seq: 400, filename: KR3eu001_400.yaml, hash: 'sha256:455c066f70f4228f5c12541d43f7df51d64a25d7d5308e64abce5dc772ca2295'}
+  - {seq: 401, filename: KR3eu001_401.yaml, hash: 'sha256:7c49442cc51e5a613ea125cd0e62e02b2c6fd17495f3b206a8bf438f510e0a61'}
+  - {seq: 402, filename: KR3eu001_402.yaml, hash: 'sha256:b2c2e11d06750facca8253ddb7358db54529d85e2e1b640388650f2674b10907'}
+  - {seq: 403, filename: KR3eu001_403.yaml, hash: 'sha256:cbbfd80f2ceb78b43bd11bacde3181ccaa605bbd1591b38ca67768a6e277e92c'}
+  - {seq: 404, filename: KR3eu001_404.yaml, hash: 'sha256:2a3d4c4c99ebddd4c2de0ec90736db4a9bd979f452e3c31224b0d40dc5d8acd0'}
+  - {seq: 405, filename: KR3eu001_405.yaml, hash: 'sha256:19a8a1e199fec01a91f522ad46b5afb120f17962332c1658f1166ed234c57477'}
+  - {seq: 406, filename: KR3eu001_406.yaml, hash: 'sha256:96e6f60faa00a2d6c86fe4a19a33c767751c1ba45564ed97a87a10fba445be6c'}
+  - {seq: 407, filename: KR3eu001_407.yaml, hash: 'sha256:9e7d2ea28d4570b907369d5102acd71e176e91b6ebf3a6e4a6929ec7dd3b899b'}
+  - {seq: 408, filename: KR3eu001_408.yaml, hash: 'sha256:7af3cb82c3e031f29256d9a05a1550aa5bdea15703d1e4f093f9ed62d6bd25d4'}
+  markers:
+  - {seq: 358, role: markers, filename: assets/KR3eu001_358.markers.yaml, hash: 'sha256:8cbf438d3cc7eaa6e67cfa4983132c517d266f4d39ff102e69b7ca121efe129c'}
+  - {seq: 359, role: markers, filename: assets/KR3eu001_359.markers.yaml, hash: 'sha256:53e5d8bc421d036db582b9f588bbe6137e4f10d9c04b82c5c91c011f87f260de'}
+  - {seq: 360, role: markers, filename: assets/KR3eu001_360.markers.yaml, hash: 'sha256:893ff1c53b6f0c9dbacf667a8ccc239dee07c52a8db3cc55c0b350b0a999a85f'}
+  - {seq: 361, role: markers, filename: assets/KR3eu001_361.markers.yaml, hash: 'sha256:25ccc099829231f0ce07df8cc1a08c0f69a2755b37f15b1ba044426a8256a55a'}
+  - {seq: 362, role: markers, filename: assets/KR3eu001_362.markers.yaml, hash: 'sha256:2891ccdf2d57a7e3dd48a9b55ab967a2036e008d34be8e8ee538ba1e514230dc'}
+  - {seq: 363, role: markers, filename: assets/KR3eu001_363.markers.yaml, hash: 'sha256:d59d132546211db97269037c577961128f65bc496283915bc7f8e8e3f26a89f6'}
+  - {seq: 364, role: markers, filename: assets/KR3eu001_364.markers.yaml, hash: 'sha256:a9fbdf39a6e0ab22fafa114f1d2f8a7257dde87a6ac37e7e2daf99d117199a03'}
+  - {seq: 365, role: markers, filename: assets/KR3eu001_365.markers.yaml, hash: 'sha256:defcf6e6e55f1bcd1d1eba12a2e640425bd288cdfc93a1ff868e4086be7b734d'}
+  - {seq: 366, role: markers, filename: assets/KR3eu001_366.markers.yaml, hash: 'sha256:fca5f064f3dd600cf9648d31a23135e1391e8446034a188cdf201993ac0cd96c'}
+  - {seq: 367, role: markers, filename: assets/KR3eu001_367.markers.yaml, hash: 'sha256:8b32d6d69b59b2358b71712f8136750ed81d9432937275cd31cce9a0462cef9a'}
+  - {seq: 368, role: markers, filename: assets/KR3eu001_368.markers.yaml, hash: 'sha256:63a8be4b161824db624db9a06a68d775a7299b314fde1a035648264b7cf49995'}
+  - {seq: 369, role: markers, filename: assets/KR3eu001_369.markers.yaml, hash: 'sha256:557f749c905d5a63a6c8a635d756617b3c30c7a7cf50ab8da73daa80fe00f4b1'}
+  - {seq: 370, role: markers, filename: assets/KR3eu001_370.markers.yaml, hash: 'sha256:d5740767ed16f0b8a4c8a84558b916bc62da45a59c6a816a3c87036b94959c41'}
+  - {seq: 371, role: markers, filename: assets/KR3eu001_371.markers.yaml, hash: 'sha256:f2830bb07a0daccc2ac0e3d56f1045862ab90edba456278d74c977ee8a67845c'}
+  - {seq: 372, role: markers, filename: assets/KR3eu001_372.markers.yaml, hash: 'sha256:99359bb317920e9aecca4a9b90ebe06e1e56a47942789c675e5e9cfc2e959378'}
+  - {seq: 373, role: markers, filename: assets/KR3eu001_373.markers.yaml, hash: 'sha256:2656ee6427ff86de8518308682e9cc991049787fba91aaf2753eaef7b06ebe99'}
+  - {seq: 374, role: markers, filename: assets/KR3eu001_374.markers.yaml, hash: 'sha256:df65db46a641cca0ac9513ad30551504c6c35200d03b4b460bfdcb38c4371779'}
+  - {seq: 375, role: markers, filename: assets/KR3eu001_375.markers.yaml, hash: 'sha256:6329a637f3a944ba6930869f37726a577b9309af6e829c482709982b1e2d997c'}
+  - {seq: 376, role: markers, filename: assets/KR3eu001_376.markers.yaml, hash: 'sha256:b73431515b9a3cdab252d45d735ec1bd0813413dfa04583075d018fb2ccc1a67'}
+  - {seq: 377, role: markers, filename: assets/KR3eu001_377.markers.yaml, hash: 'sha256:bd3286bf3abba1c7793e7807b9c725136b1ec0b4947a53d3d304d46358fa7c45'}
+  - {seq: 378, role: markers, filename: assets/KR3eu001_378.markers.yaml, hash: 'sha256:55b0e39aa7007fb7c30b787cc4751bddcd9d9a33659e34d0f23df9659bef2136'}
+  - {seq: 379, role: markers, filename: assets/KR3eu001_379.markers.yaml, hash: 'sha256:a2382ede038f813419c4da961d0acec185843f589ae38c303bb1cce74b104cc7'}
+  - {seq: 380, role: markers, filename: assets/KR3eu001_380.markers.yaml, hash: 'sha256:e81017dcb5312819a2e1e2053279bc6e890aed2e18d89679ba4040ef6386bc2e'}
+  - {seq: 381, role: markers, filename: assets/KR3eu001_381.markers.yaml, hash: 'sha256:b24aff9960290a09386b71f71511a2580d4211c0c186d3feea1a243d16d17e2c'}
+  - {seq: 382, role: markers, filename: assets/KR3eu001_382.markers.yaml, hash: 'sha256:5659466d6c90450a155f6ce6bd59fd05441078cc013a41f17a8e7f7973fe60e8'}
+  - {seq: 383, role: markers, filename: assets/KR3eu001_383.markers.yaml, hash: 'sha256:11448af3de163e05d2ccfb2d3a01214617bbf890f8ebf1e1d141ae7afc1ea8fe'}
+  - {seq: 384, role: markers, filename: assets/KR3eu001_384.markers.yaml, hash: 'sha256:fb44351c3c6fd1ed50644e744241f2debe6507b719fe8df9d3c78d51a26ee3f6'}
+  - {seq: 385, role: markers, filename: assets/KR3eu001_385.markers.yaml, hash: 'sha256:efca6605b5325dcc96998be212e349764e8e7e4d9a81de3f7b0cad85ebf2b806'}
+  - {seq: 386, role: markers, filename: assets/KR3eu001_386.markers.yaml, hash: 'sha256:e01fce4b93b1d78853d5a278787cbdc005b19eb3c4fa5c43dffdbf708012f3b2'}
+  - {seq: 387, role: markers, filename: assets/KR3eu001_387.markers.yaml, hash: 'sha256:0cefe902f7018095149a91e58206a515d6506aeba79ba93ba3e24008e9830b3a'}
+  - {seq: 388, role: markers, filename: assets/KR3eu001_388.markers.yaml, hash: 'sha256:05c92f2ee969c9b8018053889f5012615e26d8616292da65107a936b26ffbf6a'}
+  - {seq: 389, role: markers, filename: assets/KR3eu001_389.markers.yaml, hash: 'sha256:deba4e5b86feedb4e07e06f3fe4d1ae9c2cac7590aa6e13f66578c243e5b0d0c'}
+  - {seq: 390, role: markers, filename: assets/KR3eu001_390.markers.yaml, hash: 'sha256:41f81cbd3ad2d91e10011e64e60d66215501372f4a57545fdd79592aef1ec811'}
+  - {seq: 391, role: markers, filename: assets/KR3eu001_391.markers.yaml, hash: 'sha256:a5323ea7ede871f133088579bb5419436a8bf78e47b3bfb3c866509307d9f428'}
+  - {seq: 392, role: markers, filename: assets/KR3eu001_392.markers.yaml, hash: 'sha256:4eb2ffed5879cd2d0df74e61a43cfd3cdd7a866370c7b2c3a943f946728723b4'}
+  - {seq: 393, role: markers, filename: assets/KR3eu001_393.markers.yaml, hash: 'sha256:bc120bd5b2151a7480f309a0bb3841949e1130036c8185a4933d19f6436e3769'}
+  - {seq: 394, role: markers, filename: assets/KR3eu001_394.markers.yaml, hash: 'sha256:c11ee3528cb0274746390d90f323a8f37b76027d78eb9416d9e7e847019bd275'}
+  - {seq: 395, role: markers, filename: assets/KR3eu001_395.markers.yaml, hash: 'sha256:59f05d052f210f351b42a2a7f4571a63852c1c135b68cc5b77121bcbc1828b50'}
+  - {seq: 396, role: markers, filename: assets/KR3eu001_396.markers.yaml, hash: 'sha256:8610929ae27a431e803d9ee95cf88cc9c6ada9d3a423a3e40fcd8f43ad6b1844'}
+  - {seq: 397, role: markers, filename: assets/KR3eu001_397.markers.yaml, hash: 'sha256:b69f60732cfe20170d8ca075fee4982b16d6628a28d321930600d7c6420af804'}
+  - {seq: 398, role: markers, filename: assets/KR3eu001_398.markers.yaml, hash: 'sha256:86d73f12f4d34f9d7d45cf62a535ecdef818d8483e91fae120e5a0f7dcb80196'}
+  - {seq: 399, role: markers, filename: assets/KR3eu001_399.markers.yaml, hash: 'sha256:834e732ec350d5b6d1e34063f00325645e84fe19ece84a7b997d1b66bc9a1d43'}
+  - {seq: 400, role: markers, filename: assets/KR3eu001_400.markers.yaml, hash: 'sha256:e6c7e4750aed70c7d7965aa7c38f6ed5de07d5ae93ed5dd2d98f8d3e5a485380'}
+  - {seq: 401, role: markers, filename: assets/KR3eu001_401.markers.yaml, hash: 'sha256:470e6c41e48dff3414ccb391f4a056cd53383ef96a374fc6a90d1f93ecfba5f5'}
+  - {seq: 402, role: markers, filename: assets/KR3eu001_402.markers.yaml, hash: 'sha256:7044b9c992fa23ed2683791c39ec1fde02c1c86b6b98a941587d85981f1ba1c0'}
+  - {seq: 403, role: markers, filename: assets/KR3eu001_403.markers.yaml, hash: 'sha256:ce294dbdd4f8b5e6d76c55f25768079fda940affc9cbbdd4a1d8dbcdb08571d2'}
+  - {seq: 404, role: markers, filename: assets/KR3eu001_404.markers.yaml, hash: 'sha256:e0438f74389266124a3cba2b4b57582eeb77d323d8434d6f2ec2fa93d8645bea'}
+  - {seq: 405, role: markers, filename: assets/KR3eu001_405.markers.yaml, hash: 'sha256:06b0b22feb8a19bf6791416afc8a45d41993730a13b97da777fdcceda6d74245'}
+  - {seq: 406, role: markers, filename: assets/KR3eu001_406.markers.yaml, hash: 'sha256:24ec34c9a5a02631299a57e3dc9f5c1266e379f264aaba5828d134f13b0ce96a'}
+  - {seq: 407, role: markers, filename: assets/KR3eu001_407.markers.yaml, hash: 'sha256:04bd8f7eb13e1097159965cac9a606b96f63439fe30c0844be9b26024d28d183'}
+  - {seq: 408, role: markers, filename: assets/KR3eu001_408.markers.yaml, hash: 'sha256:1088a91d0e824446c43df6f874984a54bbe916ecc07d9e23193c70ca947dd82b'}
+table_of_contents:
+- ref:
+    seq: 358
+    marker_id: KR3eu001_jc_358-d2.h1s1
+    span:
+    - body
+    - 0
+    - 17669
+  label: 卷三百五十八
+  type: section
+  level: 1
+- ref:
+    seq: 358
+    marker_id: KR3eu001_jc_358-d2d2
+    span:
+    - body
+    - 6
+    - 17669
+  label: 嬰孩門
+  type: section
+  level: 2
+- ref:
+    seq: 358
+    marker_id: KR3eu001_jc_358-d2.d2d2
+    span:
+    - body
+    - 9
+    - 2640
+  label: 總論
+  type: section
+  level: 3
+- ref:
+    seq: 358
+    marker_id: KR3eu001_jc_358-d2.d2d3
+    span:
+    - body
+    - 2640
+    - 4974
+  label: 辨形色附論
+  type: section
+  level: 3
+- ref:
+    seq: 358
+    marker_id: KR3eu001_jc_358-d2.d2d4
+    span:
+    - body
+    - 4974
+    - 5228
+  label: 小兒面部氣色
+  type: section
+  level: 3
+- ref:
+    seq: 358
+    marker_id: KR3eu001_jc_358-d2.d2d5
+    span:
+    - body
+    - 5228
+    - 5965
+  label: 分定五位所屬
+  type: section
+  level: 3
+- ref:
+    seq: 358
+    marker_id: KR3eu001_jc_358-d2.d2d6
+    span:
+    - body
+    - 5965
+    - 6629
+  label: 面上諸候察形歌
+  type: section
+  level: 3
+- ref:
+    seq: 358
+    marker_id: KR3eu001_jc_358-d2.d2d7
+    span:
+    - body
+    - 6629
+    - 6910
+  label: 小兒面部氣色總觀
+  type: section
+  level: 3
+- ref:
+    seq: 358
+    marker_id: KR3eu001_jc_358-d2.d2d8
+    span:
+    - body
+    - 6910
+    - 7038
+  label: 虎口三關指掌
+  type: section
+  level: 3
+- ref:
+    seq: 358
+    marker_id: KR3eu001_jc_358-d2.d2d9
+    span:
+    - body
+    - 7038
+    - 7387
+  label: 活幼口議詩
+  type: section
+  level: 3
+- ref:
+    seq: 358
+    marker_id: KR3eu001_jc_358-d2.d2d10
+    span:
+    - body
+    - 7387
+    - 7685
+  label: 三關詩
+  type: section
+  level: 3
+- ref:
+    seq: 358
+    marker_id: KR3eu001_jc_358-d2.d2d11
+    span:
+    - body
+    - 7685
+    - 7957
+  label: 三關紋色形狀
+  type: section
+  level: 3
+- ref:
+    seq: 358
+    marker_id: KR3eu001_jc_358-d2.d2d12
+    span:
+    - body
+    - 7957
+    - 8546
+  label: 三關指紋要訣
+  type: section
+  level: 3
+- ref:
+    seq: 358
+    marker_id: KR3eu001_jc_358-d2.d2d13
+    span:
+    - body
+    - 8546
+    - 8989
+  label: 虎口手紋脈訣
+  type: section
+  level: 3
+- ref:
+    seq: 358
+    marker_id: KR3eu001_jc_358-d2.d2d14
+    span:
+    - body
+    - 8989
+    - 9115
+  label: 指脈紋色樣
+  type: section
+  level: 3
+- ref:
+    seq: 358
+    marker_id: KR3eu001_jc_358-d2.d2d15
+    span:
+    - body
+    - 9115
+    - 9887
+  label: 脈指訣歌
+  type: section
+  level: 3
+- ref:
+    seq: 358
+    marker_id: KR3eu001_jc_358-d2.d2d16
+    span:
+    - body
+    - 9887
+    - 10434
+  label: 驗五臟氣絕證
+  type: section
+  level: 3
+- ref:
+    seq: 358
+    marker_id: KR3eu001_jc_358-d2.d2d17
+    span:
+    - body
+    - 10434
+    - 16634
+  label: 辨表裡諸證及治法
+  type: section
+  level: 3
+- ref:
+    seq: 358
+    marker_id: KR3eu001_jc_358-d2.d2d18
+    span:
+    - body
+    - 16634
+    - 17669
+  label: 五臟標本
+  type: section
+  level: 3
+- ref:
+    seq: 359
+    marker_id: KR3eu001_jc_359-d3.h1s1
+    span:
+    - body
+    - 0
+    - 24697
+  label: 卷三百五十九
+  type: section
+  level: 1
+- ref:
+    seq: 359
+    marker_id: KR3eu001_jc_359-d3d2
+    span:
+    - body
+    - 6
+    - 24697
+  label: 嬰孩門
+  type: section
+  level: 2
+- ref:
+    seq: 359
+    marker_id: KR3eu001_jc_359-d3.d2d2
+    span:
+    - body
+    - 9
+    - 251
+  label: 五臟伏敵喜傷附論
+  type: section
+  level: 3
+- ref:
+    seq: 359
+    marker_id: KR3eu001_jc_359-d3.d2d3
+    span:
+    - body
+    - 251
+    - 1315
+  label: 五位分部定位附論
+  type: section
+  level: 3
+- ref:
+    seq: 359
+    marker_id: KR3eu001_jc_359-d3.d2d4
+    span:
+    - body
+    - 1315
+    - 3041
+  label: 辨小兒脈法
+  type: section
+  level: 3
+- ref:
+    seq: 359
+    marker_id: KR3eu001_jc_359-d3.d2d5
+    span:
+    - body
+    - 3041
+    - 4815
+  label: 形候驗病詩
+  type: section
+  level: 3
+- ref:
+    seq: 359
+    marker_id: KR3eu001_jc_359-d3.d2d6
+    span:
+    - body
+    - 4815
+    - 6810
+  label: 湯氏雜病形證歌
+  type: section
+  level: 3
+- ref:
+    seq: 359
+    marker_id: KR3eu001_jc_359-d3.d2d7
+    span:
+    - body
+    - 6810
+    - 11647
+  label: 病症疑難
+  type: section
+  level: 3
+- ref:
+    seq: 359
+    marker_id: KR3eu001_jc_359-d3.d2d8
+    span:
+    - body
+    - 11647
+    - 15560
+  label: 證候發端
+  type: section
+  level: 3
+- ref:
+    seq: 359
+    marker_id: KR3eu001_jc_359-d3.d2d9
+    span:
+    - body
+    - 15560
+    - 17667
+  label: 審小兒得病之源
+  type: section
+  level: 3
+- ref:
+    seq: 359
+    marker_id: KR3eu001_jc_359-d3.d2d10
+    span:
+    - body
+    - 17667
+    - 21617
+  label: 病源歌
+  type: section
+  level: 3
+- ref:
+    seq: 359
+    marker_id: KR3eu001_jc_359-d3.d2d11
+    span:
+    - body
+    - 21617
+    - 21820
+  label: 湯氏惡候形證歌
+  type: section
+  level: 3
+- ref:
+    seq: 359
+    marker_id: KR3eu001_jc_359-d3.d2d12
+    span:
+    - body
+    - 21820
+    - 22851
+  label: 不治候歌
+  type: section
+  level: 3
+- ref:
+    seq: 359
+    marker_id: KR3eu001_jc_359-d3.d2d13
+    span:
+    - body
+    - 22851
+    - 22920
+  label: 不治證
+  type: section
+  level: 3
+- ref:
+    seq: 359
+    marker_id: KR3eu001_jc_359-d3.d2d14
+    span:
+    - body
+    - 22920
+    - 23230
+  label: 聽聲音驗病
+  type: section
+  level: 3
+- ref:
+    seq: 359
+    marker_id: KR3eu001_jc_359-d3.d2d15
+    span:
+    - body
+    - 23230
+    - 23347
+  label: 辨疑
+  type: section
+  level: 3
+- ref:
+    seq: 359
+    marker_id: KR3eu001_jc_359-d3.d2d16
+    span:
+    - body
+    - 23347
+    - 23674
+  label: 撮要
+  type: section
+  level: 3
+- ref:
+    seq: 359
+    marker_id: KR3eu001_jc_359-d3.d2d17
+    span:
+    - body
+    - 23674
+    - 23769
+  label: 論髮際穴
+  type: section
+  level: 3
+- ref:
+    seq: 359
+    marker_id: KR3eu001_jc_359-d3.d2d18
+    span:
+    - body
+    - 23769
+    - 23836
+  label: 灌藥服藥法
+  type: section
+  level: 3
+- ref:
+    seq: 359
+    marker_id: KR3eu001_jc_359-d3.d2d19
+    span:
+    - body
+    - 23836
+    - 24431
+  label: 論腦麝銀粉巴硝等不可輕用
+  type: section
+  level: 3
+- ref:
+    seq: 359
+    marker_id: KR3eu001_jc_359-d3.d2d20
+    span:
+    - body
+    - 24431
+    - 24576
+  label: 小兒四時用藥拔粹
+  type: section
+  level: 3
+- ref:
+    seq: 359
+    marker_id: KR3eu001_jc_359-d3.d2d21
+    span:
+    - body
+    - 24576
+    - 24697
+  label: 新生兒戒灸
+  type: section
+  level: 3
+- ref:
+    seq: 360
+    marker_id: KR3eu001_jc_360-d4.h1s1
+    span:
+    - body
+    - 0
+    - 16884
+  label: 卷三百六十
+  type: section
+  level: 1
+- ref:
+    seq: 360
+    marker_id: KR3eu001_jc_360-d4d2
+    span:
+    - body
+    - 5
+    - 16884
+  label: 嬰孩初生門
+  type: section
+  level: 2
+- ref:
+    seq: 360
+    marker_id: KR3eu001_jc_360-d4.d2d2
+    span:
+    - body
+    - 10
+    - 12
+  label: 總論
+  type: section
+  level: 3
+- ref:
+    seq: 360
+    marker_id: KR3eu001_jc_360-d4.d2d3
+    span:
+    - body
+    - 12
+    - 152
+  label: 辨小兒初受氣
+  type: section
+  level: 3
+- ref:
+    seq: 360
+    marker_id: KR3eu001_jc_360-d4.d2d4
+    span:
+    - body
+    - 152
+    - 527
+  label: 相貌壽法
+  type: section
+  level: 3
+- ref:
+    seq: 360
+    marker_id: KR3eu001_jc_360-d4.d2d5
+    span:
+    - body
+    - 527
+    - 2289
+  label: 論初生諸疾並治法
+  type: section
+  level: 3
+- ref:
+    seq: 360
+    marker_id: KR3eu001_jc_360-d4.d2d6
+    span:
+    - body
+    - 2289
+    - 4336
+  label: 論新生將護法
+  type: section
+  level: 3
+- ref:
+    seq: 360
+    marker_id: KR3eu001_jc_360-d4.d2d7
+    span:
+    - body
+    - 4336
+    - 4598
+  label: 論乳兒法
+  type: section
+  level: 3
+- ref:
+    seq: 360
+    marker_id: KR3eu001_jc_360-d4.d2d8
+    span:
+    - body
+    - 4598
+    - 5652
+  label: 乳生病雜治
+  type: section
+  level: 3
+- ref:
+    seq: 360
+    marker_id: KR3eu001_jc_360-d4.d2d9
+    span:
+    - body
+    - 5652
+    - 7269
+  label: 初生方法
+  type: section
+  level: 3
+- ref:
+    seq: 360
+    marker_id: KR3eu001_jc_360-d4.d2d10
+    span:
+    - body
+    - 7269
+    - 7552
+  label: 小兒面部氣色總觀
+  type: section
+  level: 3
+- ref:
+    seq: 360
+    marker_id: KR3eu001_jc_360-d4.d2d11
+    span:
+    - body
+    - 7552
+    - 9332
+  label: 虎口三關指掌
+  type: section
+  level: 3
+- ref:
+    seq: 360
+    marker_id: KR3eu001_jc_360-d4.d2d12
+    span:
+    - body
+    - 9332
+    - 9455
+  label: 孩子要用藥物
+  type: section
+  level: 3
+- ref:
+    seq: 360
+    marker_id: KR3eu001_jc_360-d4.d2d13
+    span:
+    - body
+    - 9455
+    - 11654
+  label: 藏衣法
+  type: section
+  level: 3
+- ref:
+    seq: 360
+    marker_id: KR3eu001_jc_360-d4.d2d14
+    span:
+    - body
+    - 11654
+    - 16884
+  label: 臍風撮口附論
+  type: section
+  level: 3
+- ref:
+    seq: 361
+    marker_id: KR3eu001_jc_361-d5.h1s1
+    span:
+    - body
+    - 0
+    - 24207
+  label: 卷三百六十一
+  type: section
+  level: 1
+- ref:
+    seq: 361
+    marker_id: KR3eu001_jc_361-d5d2
+    span:
+    - body
+    - 6
+    - 24207
+  label: 嬰兒初生門
+  type: section
+  level: 2
+- ref:
+    seq: 361
+    marker_id: KR3eu001_jc_361-d5.d2d2
+    span:
+    - body
+    - 11
+    - 1244
+  label: 胎寒附論
+  type: section
+  level: 3
+- ref:
+    seq: 361
+    marker_id: KR3eu001_jc_361-d5.d2d3
+    span:
+    - body
+    - 1244
+    - 1781
+  label: 胎熱附論
+  type: section
+  level: 3
+- ref:
+    seq: 361
+    marker_id: KR3eu001_jc_361-d5.d2d4
+    span:
+    - body
+    - 1781
+    - 2435
+  label: 胎驚附論
+  type: section
+  level: 3
+- ref:
+    seq: 361
+    marker_id: KR3eu001_jc_361-d5.d2d5
+    span:
+    - body
+    - 2435
+    - 5858
+  label: 胎風附論
+  type: section
+  level: 3
+- ref:
+    seq: 361
+    marker_id: KR3eu001_jc_361-d5.d2d6
+    span:
+    - body
+    - 5858
+    - 6211
+  label: 胎黃附論
+  type: section
+  level: 3
+- ref:
+    seq: 361
+    marker_id: KR3eu001_jc_361-d5.d2d7
+    span:
+    - body
+    - 6211
+    - 10275
+  label: 變蒸附論
+  type: section
+  level: 3
+- ref:
+    seq: 361
+    marker_id: KR3eu001_jc_361-d5.d2d8
+    span:
+    - body
+    - 10275
+    - 13639
+  label: 驚啼附論
+  type: section
+  level: 3
+- ref:
+    seq: 361
+    marker_id: KR3eu001_jc_361-d5.d2d9
+    span:
+    - body
+    - 13639
+    - 17332
+  label: 夜啼附論
+  type: section
+  level: 3
+- ref:
+    seq: 361
+    marker_id: KR3eu001_jc_361-d5.d2d10
+    span:
+    - body
+    - 17332
+    - 18081
+  label: 躽啼附論
+  type: section
+  level: 3
+- ref:
+    seq: 361
+    marker_id: KR3eu001_jc_361-d5.d2d11
+    span:
+    - body
+    - 18081
+    - 19743
+  label: 盤腸氣瘹啼附論
+  type: section
+  level: 3
+- ref:
+    seq: 361
+    marker_id: KR3eu001_jc_361-d5.d2d12
+    span:
+    - body
+    - 19743
+    - 20773
+  label: 驚風內瘹啼附論
+  type: section
+  level: 3
+- ref:
+    seq: 361
+    marker_id: KR3eu001_jc_361-d5.d2d13
+    span:
+    - body
+    - 20773
+    - 21772
+  label: 胎寒胃冷啼附論
+  type: section
+  level: 3
+- ref:
+    seq: 361
+    marker_id: KR3eu001_jc_361-d5.d2d14
+    span:
+    - body
+    - 21772
+    - 22029
+  label: 胎熱伏心啼附論
+  type: section
+  level: 3
+- ref:
+    seq: 361
+    marker_id: KR3eu001_jc_361-d5.d2d15
+    span:
+    - body
+    - 22029
+    - 22507
+  label: 邪干心痛啼附論
+  type: section
+  level: 3
+- ref:
+    seq: 361
+    marker_id: KR3eu001_jc_361-d5.d2d16
+    span:
+    - body
+    - 22507
+    - 23218
+  label: 心腹痛啼附論
+  type: section
+  level: 3
+- ref:
+    seq: 361
+    marker_id: KR3eu001_jc_361-d5.d2d17
+    span:
+    - body
+    - 23218
+    - 23374
+  label: 乳食作痛啼附論
+  type: section
+  level: 3
+- ref:
+    seq: 361
+    marker_id: KR3eu001_jc_361-d5.d2d18
+    span:
+    - body
+    - 23374
+    - 24207
+  label: 小兒不吃乳附論
+  type: section
+  level: 3
+- ref:
+    seq: 362
+    marker_id: KR3eu001_jc_362-d6.h1s1
+    span:
+    - body
+    - 0
+    - 5521
+  label: 卷三百六十二
+  type: section
+  level: 1
+- ref:
+    seq: 362
+    marker_id: KR3eu001_jc_362-d6d2
+    span:
+    - body
+    - 6
+    - 5521
+  label: 嬰孩五臟門
+  type: section
+  level: 2
+- ref:
+    seq: 362
+    marker_id: KR3eu001_jc_362-d6.d2d2
+    span:
+    - body
+    - 11
+    - 859
+  label: 總論
+  type: section
+  level: 3
+- ref:
+    seq: 362
+    marker_id: KR3eu001_jc_362-d6.d2d3
+    span:
+    - body
+    - 859
+    - 1251
+  label: 心臟附論
+  type: section
+  level: 3
+- ref:
+    seq: 362
+    marker_id: KR3eu001_jc_362-d6.d2d4
+    span:
+    - body
+    - 1251
+    - 1930
+  label: 肝臟附論
+  type: section
+  level: 3
+- ref:
+    seq: 362
+    marker_id: KR3eu001_jc_362-d6.d2d5
+    span:
+    - body
+    - 1930
+    - 3957
+  label: 脾臟附論
+  type: section
+  level: 3
+- ref:
+    seq: 362
+    marker_id: KR3eu001_jc_362-d6.d2d6
+    span:
+    - body
+    - 3957
+    - 4567
+  label: 肺臟附論
+  type: section
+  level: 3
+- ref:
+    seq: 362
+    marker_id: KR3eu001_jc_362-d6.d2d7
+    span:
+    - body
+    - 4567
+    - 5521
+  label: 腎臟附論
+  type: section
+  level: 3
+- ref:
+    seq: 363
+    marker_id: KR3eu001_jc_363-d7.h1s1
+    span:
+    - body
+    - 0
+    - 16254
+  label: 卷三百六十三
+  type: section
+  level: 1
+- ref:
+    seq: 363
+    marker_id: KR3eu001_jc_363-d7d2
+    span:
+    - body
+    - 6
+    - 16254
+  label: 嬰孩頭眼耳鼻門
+  type: section
+  level: 2
+- ref:
+    seq: 363
+    marker_id: KR3eu001_jc_363-d7.d2d2
+    span:
+    - body
+    - 13
+    - 5140
+  label: 頭瘡附論
+  type: section
+  level: 3
+- ref:
+    seq: 363
+    marker_id: KR3eu001_jc_363-d7.d2d3
+    span:
+    - body
+    - 5140
+    - 5948
+  label: 頭不生髮附論
+  type: section
+  level: 3
+- ref:
+    seq: 363
+    marker_id: KR3eu001_jc_363-d7.d2d4
+    span:
+    - body
+    - 5948
+    - 8281
+  label: 解顱附論
+  type: section
+  level: 3
+- ref:
+    seq: 363
+    marker_id: KR3eu001_jc_363-d7.d2d5
+    span:
+    - body
+    - 8281
+    - 8895
+  label: 囟填陷附論
+  type: section
+  level: 3
+- ref:
+    seq: 363
+    marker_id: KR3eu001_jc_363-d7.d2d6
+    span:
+    - body
+    - 8895
+    - 9492
+  label: 囟風傷寒附論
+  type: section
+  level: 3
+- ref:
+    seq: 363
+    marker_id: KR3eu001_jc_363-d7.d2d7
+    span:
+    - body
+    - 9492
+    - 9877
+  label: 眉瘡附論
+  type: section
+  level: 3
+- ref:
+    seq: 363
+    marker_id: KR3eu001_jc_363-d7.d2d8
+    span:
+    - body
+    - 9877
+    - 10639
+  label: 眼目附總論
+  type: section
+  level: 3
+- ref:
+    seq: 363
+    marker_id: KR3eu001_jc_363-d7.d2d9
+    span:
+    - body
+    - 10639
+    - 11644
+  label: 雀目附論
+  type: section
+  level: 3
+- ref:
+    seq: 363
+    marker_id: KR3eu001_jc_363-d7.d2d10
+    span:
+    - body
+    - 11644
+    - 12878
+  label: 治眼胎赤痛附論
+  type: section
+  level: 3
+- ref:
+    seq: 363
+    marker_id: KR3eu001_jc_363-d7.d2d11
+    span:
+    - body
+    - 12878
+    - 16254
+  label: 目赤腫痛附論
+  type: section
+  level: 3
+- ref:
+    seq: 364
+    marker_id: KR3eu001_jc_364-d8.h1s1
+    span:
+    - body
+    - 0
+    - 15007
+  label: 卷三百六十四
+  type: section
+  level: 1
+- ref:
+    seq: 364
+    marker_id: KR3eu001_jc_364-d8d2
+    span:
+    - body
+    - 6
+    - 15007
+  label: 嬰孩頭眼耳鼻門
+  type: section
+  level: 2
+- ref:
+    seq: 364
+    marker_id: KR3eu001_jc_364-d8.d2d2
+    span:
+    - body
+    - 13
+    - 2939
+  label: 眼生翳膜附論
+  type: section
+  level: 3
+- ref:
+    seq: 364
+    marker_id: KR3eu001_jc_364-d8.d2d3
+    span:
+    - body
+    - 2939
+    - 3556
+  label: 目偏視通睛附論
+  type: section
+  level: 3
+- ref:
+    seq: 364
+    marker_id: KR3eu001_jc_364-d8.d2d4
+    span:
+    - body
+    - 3556
+    - 3829
+  label: 眼瞼生贅附論
+  type: section
+  level: 3
+- ref:
+    seq: 364
+    marker_id: KR3eu001_jc_364-d8.d2d5
+    span:
+    - body
+    - 3829
+    - 4450
+  label: 青盲外障附論
+  type: section
+  level: 3
+- ref:
+    seq: 364
+    marker_id: KR3eu001_jc_364-d8.d2d6
+    span:
+    - body
+    - 4450
+    - 5408
+  label: 疳眼外障附論
+  type: section
+  level: 3
+- ref:
+    seq: 364
+    marker_id: KR3eu001_jc_364-d8.d2d7
+    span:
+    - body
+    - 5408
+    - 5864
+  label: 癍瘡入眼外障附論
+  type: section
+  level: 3
+- ref:
+    seq: 364
+    marker_id: KR3eu001_jc_364-d8.d2d8
+    span:
+    - body
+    - 5864
+    - 6880
+  label: 緣目生瘡附論
+  type: section
+  level: 3
+- ref:
+    seq: 364
+    marker_id: KR3eu001_jc_364-d8.d2d9
+    span:
+    - body
+    - 6880
+    - 7251
+  label: 耳疾總論
+  type: section
+  level: 3
+- ref:
+    seq: 364
+    marker_id: KR3eu001_jc_364-d8.d2d10
+    span:
+    - body
+    - 7251
+    - 7846
+  label: 耳聾附論
+  type: section
+  level: 3
+- ref:
+    seq: 364
+    marker_id: KR3eu001_jc_364-d8.d2d11
+    span:
+    - body
+    - 7846
+    - 9496
+  label: 聤耳附論
+  type: section
+  level: 3
+- ref:
+    seq: 364
+    marker_id: KR3eu001_jc_364-d8.d2d12
+    span:
+    - body
+    - 9496
+    - 9890
+  label: 耳瘡附論
+  type: section
+  level: 3
+- ref:
+    seq: 364
+    marker_id: KR3eu001_jc_364-d8.d2d13
+    span:
+    - body
+    - 9890
+    - 10450
+  label: 百蟲入耳
+  type: section
+  level: 3
+- ref:
+    seq: 364
+    marker_id: KR3eu001_jc_364-d8.d2d14
+    span:
+    - body
+    - 10450
+    - 11467
+  label: 鼻塞不通附論
+  type: section
+  level: 3
+- ref:
+    seq: 364
+    marker_id: KR3eu001_jc_364-d8.d2d15
+    span:
+    - body
+    - 11467
+    - 11817
+  label: 小兒鼻齆塞附論
+  type: section
+  level: 3
+- ref:
+    seq: 364
+    marker_id: KR3eu001_jc_364-d8.d2d16
+    span:
+    - body
+    - 11817
+    - 12494
+  label: 鼻衄附論
+  type: section
+  level: 3
+- ref:
+    seq: 364
+    marker_id: KR3eu001_jc_364-d8.d2d17
+    span:
+    - body
+    - 12494
+    - 13936
+  label: 小兒腦熱鼻乾無涕附論
+  type: section
+  level: 3
+- ref:
+    seq: 364
+    marker_id: KR3eu001_jc_364-d8.d2d18
+    span:
+    - body
+    - 13936
+    - 14564
+  label: 小兒鼻多濁涕附論
+  type: section
+  level: 3
+- ref:
+    seq: 364
+    marker_id: KR3eu001_jc_364-d8.d2d19
+    span:
+    - body
+    - 14564
+    - 15007
+  label: 鼻疳瘡
+  type: section
+  level: 3
+- ref:
+    seq: 365
+    marker_id: KR3eu001_jc_365-d9.h1s1
+    span:
+    - body
+    - 0
+    - 10635
+  label: 卷三百六十五
+  type: section
+  level: 1
+- ref:
+    seq: 365
+    marker_id: KR3eu001_jc_365-d9d2
+    span:
+    - body
+    - 6
+    - 10635
+  label: 嬰孩唇舌口齒咽喉門
+  type: section
+  level: 2
+- ref:
+    seq: 365
+    marker_id: KR3eu001_jc_365-d9.d2d2
+    span:
+    - body
+    - 15
+    - 1129
+  label: 唇瘡等疾附論
+  type: section
+  level: 3
+- ref:
+    seq: 365
+    marker_id: KR3eu001_jc_365-d9.d2d3
+    span:
+    - body
+    - 1129
+    - 7622
+  label: 口瘡等疾附論
+  type: section
+  level: 3
+- ref:
+    seq: 365
+    marker_id: KR3eu001_jc_365-d9.d2d4
+    span:
+    - body
+    - 7622
+    - 10635
+  label: 舌腫等疾附論
+  type: section
+  level: 3
+- ref:
+    seq: 366
+    marker_id: KR3eu001_jc_366-d10.h1s1
+    span:
+    - body
+    - 0
+    - 10746
+  label: 卷三百六十六
+  type: section
+  level: 1
+- ref:
+    seq: 366
+    marker_id: KR3eu001_jc_366-d10d2
+    span:
+    - body
+    - 6
+    - 10746
+  label: 嬰孩唇舌口齒咽喉門
+  type: section
+  level: 2
+- ref:
+    seq: 366
+    marker_id: KR3eu001_jc_366-d10.d2d2
+    span:
+    - body
+    - 15
+    - 3125
+  label: 牙齒疼痛等疾附論
+  type: section
+  level: 3
+- ref:
+    seq: 366
+    marker_id: KR3eu001_jc_366-d10.d2d3
+    span:
+    - body
+    - 3125
+    - 5860
+  label: 咽喉等疾附論
+  type: section
+  level: 3
+- ref:
+    seq: 366
+    marker_id: KR3eu001_jc_366-d10.d2d4
+    span:
+    - body
+    - 5860
+    - 8823
+  label: 中風口噤附論
+  type: section
+  level: 3
+- ref:
+    seq: 366
+    marker_id: KR3eu001_jc_366-d10.d2d5
+    span:
+    - body
+    - 8823
+    - 10746
+  label: 語音不出等疾附論
+  type: section
+  level: 3
+- ref:
+    seq: 367
+    marker_id: KR3eu001_jc_367-d11.h1s1
+    span:
+    - body
+    - 0
+    - 12963
+  label: 卷三百六十七
+  type: section
+  level: 1
+- ref:
+    seq: 367
+    marker_id: KR3eu001_jc_367-d11d2
+    span:
+    - body
+    - 6
+    - 12963
+  label: 嬰孩諸風門
+  type: section
+  level: 2
+- ref:
+    seq: 367
+    marker_id: KR3eu001_jc_367-d11.d2d2
+    span:
+    - body
+    - 11
+    - 1520
+  label: 總論
+  type: section
+  level: 3
+- ref:
+    seq: 367
+    marker_id: KR3eu001_jc_367-d11.d2d3
+    span:
+    - body
+    - 1520
+    - 6939
+  label: 中風附論
+  type: section
+  level: 3
+- ref:
+    seq: 367
+    marker_id: KR3eu001_jc_367-d11.d2d4
+    span:
+    - body
+    - 6939
+    - 8346
+  label: 中風失音不能語附論
+  type: section
+  level: 3
+- ref:
+    seq: 367
+    marker_id: KR3eu001_jc_367-d11.d2d5
+    span:
+    - body
+    - 8346
+    - 9507
+  label: 中風不隨附論
+  type: section
+  level: 3
+- ref:
+    seq: 367
+    marker_id: KR3eu001_jc_367-d11.d2d6
+    span:
+    - body
+    - 9507
+    - 10169
+  label: 中風口喎斜僻附論
+  type: section
+  level: 3
+- ref:
+    seq: 367
+    marker_id: KR3eu001_jc_367-d11.d2d7
+    span:
+    - body
+    - 10169
+    - 10825
+  label: 中風四肢拘攣附論
+  type: section
+  level: 3
+- ref:
+    seq: 367
+    marker_id: KR3eu001_jc_367-d11.d2d8
+    span:
+    - body
+    - 10825
+    - 12963
+  label: 中風痙病附論
+  type: section
+  level: 3
+- ref:
+    seq: 368
+    marker_id: KR3eu001_jc_368-d12.h1s1
+    span:
+    - body
+    - 0
+    - 21593
+  label: 卷三百六十八
+  type: section
+  level: 1
+- ref:
+    seq: 368
+    marker_id: KR3eu001_jc_368-d12d2
+    span:
+    - body
+    - 6
+    - 21593
+  label: 嬰孩傷寒門
+  type: section
+  level: 2
+- ref:
+    seq: 368
+    marker_id: KR3eu001_jc_368-d12.d2d2
+    span:
+    - body
+    - 11
+    - 15974
+  label: 總論
+  type: section
+  level: 3
+- ref:
+    seq: 368
+    marker_id: KR3eu001_jc_368-d12.d2d3
+    span:
+    - body
+    - 15974
+    - 16952
+  label: 傷寒咳嗽附論
+  type: section
+  level: 3
+- ref:
+    seq: 368
+    marker_id: KR3eu001_jc_368-d12.d2d4
+    span:
+    - body
+    - 16952
+    - 17562
+  label: 傷寒餘熱附論
+  type: section
+  level: 3
+- ref:
+    seq: 368
+    marker_id: KR3eu001_jc_368-d12.d2d5
+    span:
+    - body
+    - 17562
+    - 18038
+  label: 傷寒熱渴附論
+  type: section
+  level: 3
+- ref:
+    seq: 368
+    marker_id: KR3eu001_jc_368-d12.d2d6
+    span:
+    - body
+    - 18038
+    - 18558
+  label: 傷寒挾實附論
+  type: section
+  level: 3
+- ref:
+    seq: 368
+    marker_id: KR3eu001_jc_368-d12.d2d7
+    span:
+    - body
+    - 18558
+    - 21593
+  label: 夾驚傷寒附論
+  type: section
+  level: 3
+- ref:
+    seq: 369
+    marker_id: KR3eu001_jc_369-d13.h1s1
+    span:
+    - body
+    - 0
+    - 16653
+  label: 卷三百六十九
+  type: section
+  level: 1
+- ref:
+    seq: 369
+    marker_id: KR3eu001_jc_369-d13d2
+    span:
+    - body
+    - 6
+    - 16653
+  label: 嬰孩傷寒門
+  type: section
+  level: 2
+- ref:
+    seq: 369
+    marker_id: KR3eu001_jc_369-d13.d2d2
+    span:
+    - body
+    - 11
+    - 3907
+  label: 夾食傷寒附論
+  type: section
+  level: 3
+- ref:
+    seq: 369
+    marker_id: KR3eu001_jc_369-d13.d2d3
+    span:
+    - body
+    - 3907
+    - 5569
+  label: 時氣附論
+  type: section
+  level: 3
+- ref:
+    seq: 369
+    marker_id: KR3eu001_jc_369-d13.d2d4
+    span:
+    - body
+    - 5569
+    - 6993
+  label: 傷風附論
+  type: section
+  level: 3
+- ref:
+    seq: 369
+    marker_id: KR3eu001_jc_369-d13.d2d5
+    span:
+    - body
+    - 6993
+    - 13568
+  label: 瘟病附論
+  type: section
+  level: 3
+- ref:
+    seq: 369
+    marker_id: KR3eu001_jc_369-d13.d2d6
+    span:
+    - body
+    - 13568
+    - 14849
+  label: 熱病附論
+  type: section
+  level: 3
+- ref:
+    seq: 369
+    marker_id: KR3eu001_jc_369-d13.d2d7
+    span:
+    - body
+    - 14849
+    - 15701
+  label: 發黃附論
+  type: section
+  level: 3
+- ref:
+    seq: 369
+    marker_id: KR3eu001_jc_369-d13.d2d8
+    span:
+    - body
+    - 15701
+    - 16653
+  label: 傷暑附論
+  type: section
+  level: 3
+- ref:
+    seq: 370
+    marker_id: KR3eu001_jc_370-d14.h1s1
+    span:
+    - body
+    - 0
+    - 12880
+  label: 卷三百七十
+  type: section
+  level: 1
+- ref:
+    seq: 370
+    marker_id: KR3eu001_jc_370-d14d2
+    span:
+    - body
+    - 5
+    - 12880
+  label: 嬰孩驚風門
+  type: section
+  level: 2
+- ref:
+    seq: 370
+    marker_id: KR3eu001_jc_370-d14.d2d2
+    span:
+    - body
+    - 10
+    - 12880
+  label: 急驚風附論
+  type: section
+  level: 3
+- ref:
+    seq: 371
+    marker_id: KR3eu001_jc_371-d15.h1s1
+    span:
+    - body
+    - 0
+    - 19239
+  label: 卷三百七十一
+  type: section
+  level: 1
+- ref:
+    seq: 371
+    marker_id: KR3eu001_jc_371-d15d2
+    span:
+    - body
+    - 6
+    - 19239
+  label: 嬰孩驚風門
+  type: section
+  level: 2
+- ref:
+    seq: 371
+    marker_id: KR3eu001_jc_371-d15.d2d2
+    span:
+    - body
+    - 11
+    - 19239
+  label: 慢驚風附論
+  type: section
+  level: 3
+- ref:
+    seq: 372
+    marker_id: KR3eu001_jc_372-d16.h1s1
+    span:
+    - body
+    - 0
+    - 13737
+  label: 卷三百七十二
+  type: section
+  level: 1
+- ref:
+    seq: 372
+    marker_id: KR3eu001_jc_372-d16d2
+    span:
+    - body
+    - 6
+    - 13737
+  label: 嬰孩驚風門
+  type: section
+  level: 2
+- ref:
+    seq: 372
+    marker_id: KR3eu001_jc_372-d16.d2d2
+    span:
+    - body
+    - 11
+    - 5427
+  label: 慢脾風附論
+  type: section
+  level: 3
+- ref:
+    seq: 372
+    marker_id: KR3eu001_jc_372-d16.d2d3
+    span:
+    - body
+    - 5427
+    - 5598
+  label: 慢肝風附論
+  type: section
+  level: 3
+- ref:
+    seq: 372
+    marker_id: KR3eu001_jc_372-d16.d2d4
+    span:
+    - body
+    - 5598
+    - 7870
+  label: 驚悸附論
+  type: section
+  level: 3
+- ref:
+    seq: 372
+    marker_id: KR3eu001_jc_372-d16.d2d5
+    span:
+    - body
+    - 7870
+    - 13737
+  label: 天瘹驚風附論
+  type: section
+  level: 3
+- ref:
+    seq: 373
+    marker_id: KR3eu001_jc_373-d17.h1s1
+    span:
+    - body
+    - 0
+    - 19466
+  label: 卷三百七十三
+  type: section
+  level: 1
+- ref:
+    seq: 373
+    marker_id: KR3eu001_jc_373-d17d2
+    span:
+    - body
+    - 6
+    - 19466
+  label: 嬰孩驚風門
+  type: section
+  level: 2
+- ref:
+    seq: 373
+    marker_id: KR3eu001_jc_373-d17.d2d2
+    span:
+    - body
+    - 11
+    - 3985
+  label: 總論
+  type: section
+  level: 3
+- ref:
+    seq: 373
+    marker_id: KR3eu001_jc_373-d17.d2d3
+    span:
+    - body
+    - 3985
+    - 19466
+  label: 一切驚風
+  type: section
+  level: 3
+- ref:
+    seq: 374
+    marker_id: KR3eu001_jc_374-d18.h1s1
+    span:
+    - body
+    - 0
+    - 15000
+  label: 卷三百七十四
+  type: section
+  level: 1
+- ref:
+    seq: 374
+    marker_id: KR3eu001_jc_374-d18d2
+    span:
+    - body
+    - 6
+    - 15000
+  label: 嬰孩驚風門
+  type: section
+  level: 2
+- ref:
+    seq: 374
+    marker_id: KR3eu001_jc_374-d18.d2d2
+    span:
+    - body
+    - 11
+    - 15000
+  label: 一切驚風
+  type: section
+  level: 3
+- ref:
+    seq: 375
+    marker_id: KR3eu001_jc_375-d19.h1s1
+    span:
+    - body
+    - 0
+    - 18891
+  label: 卷三百七十五
+  type: section
+  level: 1
+- ref:
+    seq: 375
+    marker_id: KR3eu001_jc_375-d19d2
+    span:
+    - body
+    - 6
+    - 18891
+  label: 嬰孩驚風門
+  type: section
+  level: 2
+- ref:
+    seq: 375
+    marker_id: KR3eu001_jc_375-d19.d2d2
+    span:
+    - body
+    - 11
+    - 18891
+  label: 急慢驚風附論
+  type: section
+  level: 3
+- ref:
+    seq: 376
+    marker_id: KR3eu001_jc_376-d20.h1s1
+    span:
+    - body
+    - 0
+    - 17444
+  label: 卷三百七十六
+  type: section
+  level: 1
+- ref:
+    seq: 376
+    marker_id: KR3eu001_jc_376-d20d2
+    span:
+    - body
+    - 6
+    - 17444
+  label: 嬰孩一切癇門
+  type: section
+  level: 2
+- ref:
+    seq: 376
+    marker_id: KR3eu001_jc_376-d20.d2d2
+    span:
+    - body
+    - 12
+    - 1311
+  label: 總論
+  type: section
+  level: 3
+- ref:
+    seq: 376
+    marker_id: KR3eu001_jc_376-d20.d2d3
+    span:
+    - body
+    - 1311
+    - 4437
+  label: 候癇法
+  type: section
+  level: 3
+- ref:
+    seq: 376
+    marker_id: KR3eu001_jc_376-d20.d2d4
+    span:
+    - body
+    - 4437
+    - 17444
+  label: 一切癇
+  type: section
+  level: 3
+- ref:
+    seq: 377
+    marker_id: KR3eu001_jc_377-d21.h1s1
+    span:
+    - body
+    - 0
+    - 12521
+  label: 卷三百七十七
+  type: section
+  level: 1
+- ref:
+    seq: 377
+    marker_id: KR3eu001_jc_377-d21d2
+    span:
+    - body
+    - 6
+    - 12521
+  label: 嬰孩一切癇門
+  type: section
+  level: 2
+- ref:
+    seq: 377
+    marker_id: KR3eu001_jc_377-d21.d2d2
+    span:
+    - body
+    - 12
+    - 2181
+  label: 癲癇附論
+  type: section
+  level: 3
+- ref:
+    seq: 377
+    marker_id: KR3eu001_jc_377-d21.d2d3
+    span:
+    - body
+    - 2181
+    - 8008
+  label: 風癇附論
+  type: section
+  level: 3
+- ref:
+    seq: 377
+    marker_id: KR3eu001_jc_377-d21.d2d4
+    span:
+    - body
+    - 8008
+    - 8579
+  label: 風癇附論
+  type: section
+  level: 3
+- ref:
+    seq: 377
+    marker_id: KR3eu001_jc_377-d21.d2d5
+    span:
+    - body
+    - 8579
+    - 10873
+  label: 食癇附論
+  type: section
+  level: 3
+- ref:
+    seq: 377
+    marker_id: KR3eu001_jc_377-d21.d2d6
+    span:
+    - body
+    - 10873
+    - 12521
+  label: 熱癇附論
+  type: section
+  level: 3
+- ref:
+    seq: 378
+    marker_id: KR3eu001_jc_378-d22.h1s1
+    span:
+    - body
+    - 0
+    - 15996
+  label: 卷三百七十八
+  type: section
+  level: 1
+- ref:
+    seq: 378
+    marker_id: KR3eu001_jc_378-d22d2
+    span:
+    - body
+    - 6
+    - 15996
+  label: 嬰孩一切癇門
+  type: section
+  level: 2
+- ref:
+    seq: 378
+    marker_id: KR3eu001_jc_378-d22.d2d2
+    span:
+    - body
+    - 12
+    - 11728
+  label: 驚癇附論
+  type: section
+  level: 3
+- ref:
+    seq: 378
+    marker_id: KR3eu001_jc_378-d22.d2d3
+    span:
+    - body
+    - 11728
+    - 12878
+  label: 癇瘥復發附論
+  type: section
+  level: 3
+- ref:
+    seq: 378
+    marker_id: KR3eu001_jc_378-d22.d2d4
+    span:
+    - body
+    - 12878
+    - 13140
+  label: 癇瘥身面腫附論
+  type: section
+  level: 3
+- ref:
+    seq: 378
+    marker_id: KR3eu001_jc_378-d22.d2d5
+    span:
+    - body
+    - 13140
+    - 13618
+  label: 癇瘥不能語附論
+  type: section
+  level: 3
+- ref:
+    seq: 378
+    marker_id: KR3eu001_jc_378-d22.d2d6
+    span:
+    - body
+    - 13618
+    - 15996
+  label: 截癇法附論
+  type: section
+  level: 3
+- ref:
+    seq: 379
+    marker_id: KR3eu001_jc_379-d23.h1s1
+    span:
+    - body
+    - 0
+    - 17503
+  label: 卷三百七十九
+  type: section
+  level: 1
+- ref:
+    seq: 379
+    marker_id: KR3eu001_jc_379-d23d2
+    span:
+    - body
+    - 6
+    - 17503
+  label: 嬰孩諸疳門
+  type: section
+  level: 2
+- ref:
+    seq: 379
+    marker_id: KR3eu001_jc_379-d23.d2d2
+    span:
+    - body
+    - 11
+    - 3831
+  label: 總論
+  type: section
+  level: 3
+- ref:
+    seq: 379
+    marker_id: KR3eu001_jc_379-d23.d2d3
+    span:
+    - body
+    - 3831
+    - 17503
+  label: 治小兒一切疳附論
+  type: section
+  level: 3
+- ref:
+    seq: 380
+    marker_id: KR3eu001_jc_380-d24.h1s1
+    span:
+    - body
+    - 0
+    - 14558
+  label: 卷三百八十
+  type: section
+  level: 1
+- ref:
+    seq: 380
+    marker_id: KR3eu001_jc_380-d24d2
+    span:
+    - body
+    - 5
+    - 14558
+  label: 嬰孩諸疳門
+  type: section
+  level: 2
+- ref:
+    seq: 380
+    marker_id: KR3eu001_jc_380-d24.d2d2
+    span:
+    - body
+    - 10
+    - 11416
+  label: 治小兒一切疳
+  type: section
+  level: 3
+- ref:
+    seq: 380
+    marker_id: KR3eu001_jc_380-d24.d2d3
+    span:
+    - body
+    - 11416
+    - 14558
+  label: 二十四候
+  type: section
+  level: 3
+- ref:
+    seq: 381
+    marker_id: KR3eu001_jc_381-d25.h1s1
+    span:
+    - body
+    - 0
+    - 18158
+  label: 卷三百八十一
+  type: section
+  level: 1
+- ref:
+    seq: 381
+    marker_id: KR3eu001_jc_381-d25d2
+    span:
+    - body
+    - 6
+    - 18158
+  label: 嬰孩諸疳門
+  type: section
+  level: 2
+- ref:
+    seq: 381
+    marker_id: KR3eu001_jc_381-d25.d2d2
+    span:
+    - body
+    - 11
+    - 6257
+  label: 急疳附論
+  type: section
+  level: 3
+- ref:
+    seq: 381
+    marker_id: KR3eu001_jc_381-d25.d2d3
+    span:
+    - body
+    - 6257
+    - 8044
+  label: 腦疳附論
+  type: section
+  level: 3
+- ref:
+    seq: 381
+    marker_id: KR3eu001_jc_381-d25.d2d4
+    span:
+    - body
+    - 8044
+    - 10922
+  label: 口齒疳附論
+  type: section
+  level: 3
+- ref:
+    seq: 381
+    marker_id: KR3eu001_jc_381-d25.d2d5
+    span:
+    - body
+    - 10922
+    - 12159
+  label: 疳瘡附論
+  type: section
+  level: 3
+- ref:
+    seq: 381
+    marker_id: KR3eu001_jc_381-d25.d2d6
+    span:
+    - body
+    - 12159
+    - 13149
+  label: 奶疳附論
+  type: section
+  level: 3
+- ref:
+    seq: 381
+    marker_id: KR3eu001_jc_381-d25.d2d7
+    span:
+    - body
+    - 13149
+    - 13955
+  label: 內疳附論
+  type: section
+  level: 3
+- ref:
+    seq: 381
+    marker_id: KR3eu001_jc_381-d25.d2d8
+    span:
+    - body
+    - 13955
+    - 15435
+  label: 眼疳附論
+  type: section
+  level: 3
+- ref:
+    seq: 381
+    marker_id: KR3eu001_jc_381-d25.d2d9
+    span:
+    - body
+    - 15435
+    - 16960
+  label: 鼻疳附論
+  type: section
+  level: 3
+- ref:
+    seq: 381
+    marker_id: KR3eu001_jc_381-d25.d2d10
+    span:
+    - body
+    - 16960
+    - 18158
+  label: 食疳附論
+  type: section
+  level: 3
+- ref:
+    seq: 382
+    marker_id: KR3eu001_jc_382-d26.h1s1
+    span:
+    - body
+    - 0
+    - 13521
+  label: 卷三百八十二
+  type: section
+  level: 1
+- ref:
+    seq: 382
+    marker_id: KR3eu001_jc_382-d26d2
+    span:
+    - body
+    - 6
+    - 13521
+  label: 嬰孩諸疳門
+  type: section
+  level: 2
+- ref:
+    seq: 382
+    marker_id: KR3eu001_jc_382-d26.d2d2
+    span:
+    - body
+    - 11
+    - 1798
+  label: 氣疳附論
+  type: section
+  level: 3
+- ref:
+    seq: 382
+    marker_id: KR3eu001_jc_382-d26.d2d3
+    span:
+    - body
+    - 1798
+    - 3531
+  label: 風疳附論
+  type: section
+  level: 3
+- ref:
+    seq: 382
+    marker_id: KR3eu001_jc_382-d26.d2d4
+    span:
+    - body
+    - 3531
+    - 7756
+  label: 驚疳附論
+  type: section
+  level: 3
+- ref:
+    seq: 382
+    marker_id: KR3eu001_jc_382-d26.d2d5
+    span:
+    - body
+    - 7756
+    - 9178
+  label: 脊疳附論
+  type: section
+  level: 3
+- ref:
+    seq: 382
+    marker_id: KR3eu001_jc_382-d26.d2d6
+    span:
+    - body
+    - 9178
+    - 10487
+  label: 蛔疳附論
+  type: section
+  level: 3
+- ref:
+    seq: 382
+    marker_id: KR3eu001_jc_382-d26.d2d7
+    span:
+    - body
+    - 10487
+    - 12879
+  label: 乾疳附論
+  type: section
+  level: 3
+- ref:
+    seq: 382
+    marker_id: KR3eu001_jc_382-d26.d2d8
+    span:
+    - body
+    - 12879
+    - 13521
+  label: 漏疳附論
+  type: section
+  level: 3
+- ref:
+    seq: 383
+    marker_id: KR3eu001_jc_383-d27.h1s1
+    span:
+    - body
+    - 0
+    - 14033
+  label: 卷三百八十三
+  type: section
+  level: 1
+- ref:
+    seq: 383
+    marker_id: KR3eu001_jc_383-d27d2
+    span:
+    - body
+    - 6
+    - 14033
+  label: 嬰孩諸疳門
+  type: section
+  level: 2
+- ref:
+    seq: 383
+    marker_id: KR3eu001_jc_383-d27.d2d2
+    span:
+    - body
+    - 11
+    - 2485
+  label: 疳瀉附論
+  type: section
+  level: 3
+- ref:
+    seq: 383
+    marker_id: KR3eu001_jc_383-d27.d2d3
+    span:
+    - body
+    - 2485
+    - 5075
+  label: 疳渴不止附論
+  type: section
+  level: 3
+- ref:
+    seq: 383
+    marker_id: KR3eu001_jc_383-d27.d2d4
+    span:
+    - body
+    - 5075
+    - 9122
+  label: 無辜疳附論
+  type: section
+  level: 3
+- ref:
+    seq: 383
+    marker_id: KR3eu001_jc_383-d27.d2d5
+    span:
+    - body
+    - 9122
+    - 10797
+  label: 疳䘌附論
+  type: section
+  level: 3
+- ref:
+    seq: 383
+    marker_id: KR3eu001_jc_383-d27.d2d6
+    span:
+    - body
+    - 10797
+    - 14033
+  label: 五疳出蟲附論
+  type: section
+  level: 3
+- ref:
+    seq: 384
+    marker_id: KR3eu001_jc_384-d28.h1s1
+    span:
+    - body
+    - 0
+    - 23657
+  label: 卷三百八十四
+  type: section
+  level: 1
+- ref:
+    seq: 384
+    marker_id: KR3eu001_jc_384-d28d2
+    span:
+    - body
+    - 6
+    - 23657
+  label: 嬰孩諸熱疸腫門
+  type: section
+  level: 2
+- ref:
+    seq: 384
+    marker_id: KR3eu001_jc_384-d28.d2d2
+    span:
+    - body
+    - 13
+    - 12090
+  label: 諸熱附論
+  type: section
+  level: 3
+- ref:
+    seq: 384
+    marker_id: KR3eu001_jc_384-d28.d2d3
+    span:
+    - body
+    - 12090
+    - 13417
+  label: 心熱附論
+  type: section
+  level: 3
+- ref:
+    seq: 384
+    marker_id: KR3eu001_jc_384-d28.d2d4
+    span:
+    - body
+    - 13417
+    - 19675
+  label: 驚熱附論
+  type: section
+  level: 3
+- ref:
+    seq: 384
+    marker_id: KR3eu001_jc_384-d28.d2d5
+    span:
+    - body
+    - 19675
+    - 20874
+  label: 胃熱附論
+  type: section
+  level: 3
+- ref:
+    seq: 384
+    marker_id: KR3eu001_jc_384-d28.d2d6
+    span:
+    - body
+    - 20874
+    - 23657
+  label: 骨熱附論
+  type: section
+  level: 3
+- ref:
+    seq: 385
+    marker_id: KR3eu001_jc_385-d29.h1s1
+    span:
+    - body
+    - 0
+    - 13993
+  label: 卷三百八十五
+  type: section
+  level: 1
+- ref:
+    seq: 385
+    marker_id: KR3eu001_jc_385-d29d2
+    span:
+    - body
+    - 6
+    - 13993
+  label: 嬰孩諸熱疸腫門
+  type: section
+  level: 2
+- ref:
+    seq: 385
+    marker_id: KR3eu001_jc_385-d29.d2d2
+    span:
+    - body
+    - 13
+    - 4190
+  label: 風熱附論
+  type: section
+  level: 3
+- ref:
+    seq: 385
+    marker_id: KR3eu001_jc_385-d29.d2d3
+    span:
+    - body
+    - 4190
+    - 7961
+  label: 壯熱附論
+  type: section
+  level: 3
+- ref:
+    seq: 385
+    marker_id: KR3eu001_jc_385-d29.d2d4
+    span:
+    - body
+    - 7961
+    - 10349
+  label: 溫壯附論
+  type: section
+  level: 3
+- ref:
+    seq: 385
+    marker_id: KR3eu001_jc_385-d29.d2d5
+    span:
+    - body
+    - 10349
+    - 10853
+  label: 煩熱附論
+  type: section
+  level: 3
+- ref:
+    seq: 385
+    marker_id: KR3eu001_jc_385-d29.d2d6
+    span:
+    - body
+    - 10853
+    - 13993
+  label: 潮熱附論
+  type: section
+  level: 3
+- ref:
+    seq: 386
+    marker_id: KR3eu001_jc_386-d30.h1s1
+    span:
+    - body
+    - 0
+    - 14055
+  label: 卷三百八十六
+  type: section
+  level: 1
+- ref:
+    seq: 386
+    marker_id: KR3eu001_jc_386-d30d2
+    span:
+    - body
+    - 6
+    - 14055
+  label: 嬰孩諸熱疸腫門
+  type: section
+  level: 2
+- ref:
+    seq: 386
+    marker_id: KR3eu001_jc_386-d30.d2d2
+    span:
+    - body
+    - 13
+    - 741
+  label: 熱渴附論
+  type: section
+  level: 3
+- ref:
+    seq: 386
+    marker_id: KR3eu001_jc_386-d30.d2d3
+    span:
+    - body
+    - 741
+    - 2334
+  label: 寒熱往來羸瘦附論
+  type: section
+  level: 3
+- ref:
+    seq: 386
+    marker_id: KR3eu001_jc_386-d30.d2d4
+    span:
+    - body
+    - 2334
+    - 2961
+  label: 寒熱結實附論
+  type: section
+  level: 3
+- ref:
+    seq: 386
+    marker_id: KR3eu001_jc_386-d30.d2d5
+    span:
+    - body
+    - 2961
+    - 3887
+  label: 冷熱不調附論
+  type: section
+  level: 3
+- ref:
+    seq: 386
+    marker_id: KR3eu001_jc_386-d30.d2d6
+    span:
+    - body
+    - 3887
+    - 5976
+  label: 黃疸病附論
+  type: section
+  level: 3
+- ref:
+    seq: 386
+    marker_id: KR3eu001_jc_386-d30.d2d7
+    span:
+    - body
+    - 5976
+    - 11992
+  label: 諸腫附論
+  type: section
+  level: 3
+- ref:
+    seq: 386
+    marker_id: KR3eu001_jc_386-d30.d2d8
+    span:
+    - body
+    - 11992
+    - 14055
+  label: 水腫附論
+  type: section
+  level: 3
+- ref:
+    seq: 387
+    marker_id: KR3eu001_jc_387-d31.h1s1
+    span:
+    - body
+    - 0
+    - 20826
+  label: 卷三百八十七
+  type: section
+  level: 1
+- ref:
+    seq: 387
+    marker_id: KR3eu001_jc_387-d31d2
+    span:
+    - body
+    - 6
+    - 20826
+  label: 嬰孩咳嗽喘門
+  type: section
+  level: 2
+- ref:
+    seq: 387
+    marker_id: KR3eu001_jc_387-d31.d2d2
+    span:
+    - body
+    - 12
+    - 1030
+  label: 總論
+  type: section
+  level: 3
+- ref:
+    seq: 387
+    marker_id: KR3eu001_jc_387-d31.d2d3
+    span:
+    - body
+    - 1030
+    - 7585
+  label: 咳嗽附論
+  type: section
+  level: 3
+- ref:
+    seq: 387
+    marker_id: KR3eu001_jc_387-d31.d2d4
+    span:
+    - body
+    - 7585
+    - 14049
+  label: 咳逆上氣附論
+  type: section
+  level: 3
+- ref:
+    seq: 387
+    marker_id: KR3eu001_jc_387-d31.d2d5
+    span:
+    - body
+    - 14049
+    - 15850
+  label: 咳嗽咽喉作呀呷聲附論
+  type: section
+  level: 3
+- ref:
+    seq: 387
+    marker_id: KR3eu001_jc_387-d31.d2d6
+    span:
+    - body
+    - 15850
+    - 19351
+  label: 痰實附論
+  type: section
+  level: 3
+- ref:
+    seq: 387
+    marker_id: KR3eu001_jc_387-d31.d2d7
+    span:
+    - body
+    - 19351
+    - 20826
+  label: 喘附論
+  type: section
+  level: 3
+- ref:
+    seq: 388
+    marker_id: KR3eu001_jc_388-d32.h1s1
+    span:
+    - body
+    - 0
+    - 14522
+  label: 卷三百八十八
+  type: section
+  level: 1
+- ref:
+    seq: 388
+    marker_id: KR3eu001_jc_388-d32d2
+    span:
+    - body
+    - 6
+    - 14522
+  label: 嬰孩大小便淋秘門
+  type: section
+  level: 2
+- ref:
+    seq: 388
+    marker_id: KR3eu001_jc_388-d32.d2d2
+    span:
+    - body
+    - 14
+    - 3669
+  label: 淋秘附論
+  type: section
+  level: 3
+- ref:
+    seq: 388
+    marker_id: KR3eu001_jc_388-d32.d2d3
+    span:
+    - body
+    - 3669
+    - 4220
+  label: 石淋附論
+  type: section
+  level: 3
+- ref:
+    seq: 388
+    marker_id: KR3eu001_jc_388-d32.d2d4
+    span:
+    - body
+    - 4220
+    - 5014
+  label: 血淋附論
+  type: section
+  level: 3
+- ref:
+    seq: 388
+    marker_id: KR3eu001_jc_388-d32.d2d5
+    span:
+    - body
+    - 5014
+    - 6144
+  label: 遺尿附論
+  type: section
+  level: 3
+- ref:
+    seq: 388
+    marker_id: KR3eu001_jc_388-d32.d2d6
+    span:
+    - body
+    - 6144
+    - 6879
+  label: 尿血附論
+  type: section
+  level: 3
+- ref:
+    seq: 388
+    marker_id: KR3eu001_jc_388-d32.d2d7
+    span:
+    - body
+    - 6879
+    - 7181
+  label: 白濁附論
+  type: section
+  level: 3
+- ref:
+    seq: 388
+    marker_id: KR3eu001_jc_388-d32.d2d8
+    span:
+    - body
+    - 7181
+    - 7866
+  label: 小便赤澀附論
+  type: section
+  level: 3
+- ref:
+    seq: 388
+    marker_id: KR3eu001_jc_388-d32.d2d9
+    span:
+    - body
+    - 7866
+    - 10018
+  label: 小便不通附論
+  type: section
+  level: 3
+- ref:
+    seq: 388
+    marker_id: KR3eu001_jc_388-d32.d2d10
+    span:
+    - body
+    - 10018
+    - 11178
+  label: 秘結附論
+  type: section
+  level: 3
+- ref:
+    seq: 388
+    marker_id: KR3eu001_jc_388-d32.d2d11
+    span:
+    - body
+    - 11178
+    - 12826
+  label: 大便不通附論
+  type: section
+  level: 3
+- ref:
+    seq: 388
+    marker_id: KR3eu001_jc_388-d32.d2d12
+    span:
+    - body
+    - 12826
+    - 13945
+  label: 大便血附論
+  type: section
+  level: 3
+- ref:
+    seq: 388
+    marker_id: KR3eu001_jc_388-d32.d2d13
+    span:
+    - body
+    - 13945
+    - 14522
+  label: 大便青附論
+  type: section
+  level: 3
+- ref:
+    seq: 389
+    marker_id: KR3eu001_jc_389-d33.h1s1
+    span:
+    - body
+    - 0
+    - 4821
+  label: 卷三百八十九
+  type: section
+  level: 1
+- ref:
+    seq: 389
+    marker_id: KR3eu001_jc_389-d33d2
+    span:
+    - body
+    - 6
+    - 4821
+  label: 嬰孩諸血痔疾門
+  type: section
+  level: 2
+- ref:
+    seq: 389
+    marker_id: KR3eu001_jc_389-d33.d2d2
+    span:
+    - body
+    - 13
+    - 714
+  label: 總論
+  type: section
+  level: 3
+- ref:
+    seq: 389
+    marker_id: KR3eu001_jc_389-d33.d2d3
+    span:
+    - body
+    - 714
+    - 1789
+  label: 吐血附論
+  type: section
+  level: 3
+- ref:
+    seq: 389
+    marker_id: KR3eu001_jc_389-d33.d2d4
+    span:
+    - body
+    - 1789
+    - 3512
+  label: 鼻衄附論
+  type: section
+  level: 3
+- ref:
+    seq: 389
+    marker_id: KR3eu001_jc_389-d33.d2d5
+    span:
+    - body
+    - 3512
+    - 3633
+  label: 九竅出血
+  type: section
+  level: 3
+- ref:
+    seq: 389
+    marker_id: KR3eu001_jc_389-d33.d2d6
+    span:
+    - body
+    - 3633
+    - 4821
+  label: 痔附論
+  type: section
+  level: 3
+- ref:
+    seq: 390
+    marker_id: KR3eu001_jc_390-d34.h1s1
+    span:
+    - body
+    - 0
+    - 15028
+  label: 卷三百九十
+  type: section
+  level: 1
+- ref:
+    seq: 390
+    marker_id: KR3eu001_jc_390-d34d2
+    span:
+    - body
+    - 5
+    - 15028
+  label: 嬰孩心腹痛等疾門
+  type: section
+  level: 2
+- ref:
+    seq: 390
+    marker_id: KR3eu001_jc_390-d34.d2d2
+    span:
+    - body
+    - 13
+    - 2692
+  label: 心腹痛附論
+  type: section
+  level: 3
+- ref:
+    seq: 390
+    marker_id: KR3eu001_jc_390-d34.d2d3
+    span:
+    - body
+    - 2692
+    - 9476
+  label: 瘧疾附論
+  type: section
+  level: 3
+- ref:
+    seq: 390
+    marker_id: KR3eu001_jc_390-d34.d2d4
+    span:
+    - body
+    - 9476
+    - 11224
+  label: 渴疾附論
+  type: section
+  level: 3
+- ref:
+    seq: 390
+    marker_id: KR3eu001_jc_390-d34.d2d5
+    span:
+    - body
+    - 11224
+    - 15028
+  label: 盜汗附論
+  type: section
+  level: 3
+- ref:
+    seq: 391
+    marker_id: KR3eu001_jc_391-d35.h1s1
+    span:
+    - body
+    - 0
+    - 16927
+  label: 卷三百九十一
+  type: section
+  level: 1
+- ref:
+    seq: 391
+    marker_id: KR3eu001_jc_391-d35d2
+    span:
+    - body
+    - 6
+    - 16927
+  label: 嬰孩癖積脹滿門
+  type: section
+  level: 2
+- ref:
+    seq: 391
+    marker_id: KR3eu001_jc_391-d35.d2d2
+    span:
+    - body
+    - 13
+    - 2654
+  label: 總論
+  type: section
+  level: 3
+- ref:
+    seq: 391
+    marker_id: KR3eu001_jc_391-d35.d2d3
+    span:
+    - body
+    - 2654
+    - 11032
+  label: 諸癖結脹滿
+  type: section
+  level: 3
+- ref:
+    seq: 391
+    marker_id: KR3eu001_jc_391-d35.d2d4
+    span:
+    - body
+    - 11032
+    - 12238
+  label: 食症附論
+  type: section
+  level: 3
+- ref:
+    seq: 391
+    marker_id: KR3eu001_jc_391-d35.d2d5
+    span:
+    - body
+    - 12238
+    - 16927
+  label: 癖氣附論
+  type: section
+  level: 3
+- ref:
+    seq: 392
+    marker_id: KR3eu001_jc_392-d36.h1s1
+    span:
+    - body
+    - 0
+    - 21233
+  label: 卷三百九十二
+  type: section
+  level: 1
+- ref:
+    seq: 392
+    marker_id: KR3eu001_jc_392-d36d2
+    span:
+    - body
+    - 6
+    - 21233
+  label: 嬰孩癖積脹滿門
+  type: section
+  level: 2
+- ref:
+    seq: 392
+    marker_id: KR3eu001_jc_392-d36.d2d2
+    span:
+    - body
+    - 13
+    - 5153
+  label: 乳癖附論
+  type: section
+  level: 3
+- ref:
+    seq: 392
+    marker_id: KR3eu001_jc_392-d36.d2d3
+    span:
+    - body
+    - 5153
+    - 5962
+  label: 痃氣附論
+  type: section
+  level: 3
+- ref:
+    seq: 392
+    marker_id: KR3eu001_jc_392-d36.d2d4
+    span:
+    - body
+    - 5962
+    - 8493
+  label: 痞結附論
+  type: section
+  level: 3
+- ref:
+    seq: 392
+    marker_id: KR3eu001_jc_392-d36.d2d5
+    span:
+    - body
+    - 8493
+    - 20256
+  label: 積聚附論
+  type: section
+  level: 3
+- ref:
+    seq: 392
+    marker_id: KR3eu001_jc_392-d36.d2d6
+    span:
+    - body
+    - 20256
+    - 21233
+  label: 傷飽附論
+  type: section
+  level: 3
+- ref:
+    seq: 393
+    marker_id: KR3eu001_jc_393-d37.h1s1
+    span:
+    - body
+    - 0
+    - 20941
+  label: 卷三百九十三
+  type: section
+  level: 1
+- ref:
+    seq: 393
+    marker_id: KR3eu001_jc_393-d37d2
+    span:
+    - body
+    - 6
+    - 20941
+  label: 嬰孩癖積脹滿門
+  type: section
+  level: 2
+- ref:
+    seq: 393
+    marker_id: KR3eu001_jc_393-d37.d2d2
+    span:
+    - body
+    - 13
+    - 4971
+  label: 宿食不消附論
+  type: section
+  level: 3
+- ref:
+    seq: 393
+    marker_id: KR3eu001_jc_393-d37.d2d3
+    span:
+    - body
+    - 4971
+    - 8784
+  label: 腹脹附論
+  type: section
+  level: 3
+- ref:
+    seq: 393
+    marker_id: KR3eu001_jc_393-d37.d2d4
+    span:
+    - body
+    - 8784
+    - 12059
+  label: 丁奚腹大附論
+  type: section
+  level: 3
+- ref:
+    seq: 393
+    marker_id: KR3eu001_jc_393-d37.d2d5
+    span:
+    - body
+    - 12059
+    - 13509
+  label: 哺露附論
+  type: section
+  level: 3
+- ref:
+    seq: 393
+    marker_id: KR3eu001_jc_393-d37.d2d6
+    span:
+    - body
+    - 13509
+    - 20080
+  label: 脾胃不和附論
+  type: section
+  level: 3
+- ref:
+    seq: 393
+    marker_id: KR3eu001_jc_393-d37.d2d7
+    span:
+    - body
+    - 20080
+    - 20941
+  label: 羸瘦附論
+  type: section
+  level: 3
+- ref:
+    seq: 394
+    marker_id: KR3eu001_jc_394-d38.h1s1
+    span:
+    - body
+    - 0
+    - 18625
+  label: 卷三百九十四
+  type: section
+  level: 1
+- ref:
+    seq: 394
+    marker_id: KR3eu001_jc_394-d38d2
+    span:
+    - body
+    - 6
+    - 18625
+  label: 嬰孩吐瀉門
+  type: section
+  level: 2
+- ref:
+    seq: 394
+    marker_id: KR3eu001_jc_394-d38.d2d2
+    span:
+    - body
+    - 11
+    - 5052
+  label: 總論
+  type: section
+  level: 3
+- ref:
+    seq: 394
+    marker_id: KR3eu001_jc_394-d38.d2d3
+    span:
+    - body
+    - 5052
+    - 7234
+  label: 吐哯附論
+  type: section
+  level: 3
+- ref:
+    seq: 394
+    marker_id: KR3eu001_jc_394-d38.d2d4
+    span:
+    - body
+    - 7234
+    - 8557
+  label: 噦逆附論
+  type: section
+  level: 3
+- ref:
+    seq: 394
+    marker_id: KR3eu001_jc_394-d38.d2d5
+    span:
+    - body
+    - 8557
+    - 18625
+  label: 嘔吐附論
+  type: section
+  level: 3
+- ref:
+    seq: 395
+    marker_id: KR3eu001_jc_395-d39.h1s1
+    span:
+    - body
+    - 0
+    - 25374
+  label: 卷三百九十五
+  type: section
+  level: 1
+- ref:
+    seq: 395
+    marker_id: KR3eu001_jc_395-d39d2
+    span:
+    - body
+    - 6
+    - 25374
+  label: 嬰孩吐瀉門
+  type: section
+  level: 2
+- ref:
+    seq: 395
+    marker_id: KR3eu001_jc_395-d39.d2d2
+    span:
+    - body
+    - 11
+    - 929
+  label: 冷吐附論
+  type: section
+  level: 3
+- ref:
+    seq: 395
+    marker_id: KR3eu001_jc_395-d39.d2d3
+    span:
+    - body
+    - 929
+    - 2051
+  label: 熱吐附論
+  type: section
+  level: 3
+- ref:
+    seq: 395
+    marker_id: KR3eu001_jc_395-d39.d2d4
+    span:
+    - body
+    - 2051
+    - 2881
+  label: 夾驚吐附論
+  type: section
+  level: 3
+- ref:
+    seq: 395
+    marker_id: KR3eu001_jc_395-d39.d2d5
+    span:
+    - body
+    - 2881
+    - 3049
+  label: 毒氣吐附論
+  type: section
+  level: 3
+- ref:
+    seq: 395
+    marker_id: KR3eu001_jc_395-d39.d2d6
+    span:
+    - body
+    - 3049
+    - 18524
+  label: 吐利附論
+  type: section
+  level: 3
+- ref:
+    seq: 395
+    marker_id: KR3eu001_jc_395-d39.d2d7
+    span:
+    - body
+    - 18524
+    - 24252
+  label: 霍亂附論
+  type: section
+  level: 3
+- ref:
+    seq: 395
+    marker_id: KR3eu001_jc_395-d39.d2d8
+    span:
+    - body
+    - 24252
+    - 24793
+  label: 乾霍亂附論
+  type: section
+  level: 3
+- ref:
+    seq: 395
+    marker_id: KR3eu001_jc_395-d39.d2d9
+    span:
+    - body
+    - 24793
+    - 25374
+  label: 霍亂心腹痛附論
+  type: section
+  level: 3
+- ref:
+    seq: 396
+    marker_id: KR3eu001_jc_396-d40.h1s1
+    span:
+    - body
+    - 0
+    - 13265
+  label: 卷三百九十六
+  type: section
+  level: 1
+- ref:
+    seq: 396
+    marker_id: KR3eu001_jc_396-d40d2
+    span:
+    - body
+    - 6
+    - 13265
+  label: 嬰孩下痢門
+  type: section
+  level: 2
+- ref:
+    seq: 396
+    marker_id: KR3eu001_jc_396-d40.d2d2
+    span:
+    - body
+    - 11
+    - 6533
+  label: 一切痢附論
+  type: section
+  level: 3
+- ref:
+    seq: 396
+    marker_id: KR3eu001_jc_396-d40.d2d3
+    span:
+    - body
+    - 6533
+    - 8100
+  label: 一切痢久不瘥附論
+  type: section
+  level: 3
+- ref:
+    seq: 396
+    marker_id: KR3eu001_jc_396-d40.d2d4
+    span:
+    - body
+    - 8100
+    - 8620
+  label: 久痢羸瘦附論
+  type: section
+  level: 3
+- ref:
+    seq: 396
+    marker_id: KR3eu001_jc_396-d40.d2d5
+    span:
+    - body
+    - 8620
+    - 9053
+  label: 暴痢附論
+  type: section
+  level: 3
+- ref:
+    seq: 396
+    marker_id: KR3eu001_jc_396-d40.d2d6
+    span:
+    - body
+    - 9053
+    - 9685
+  label: 胃風腹脹泄痢附論
+  type: section
+  level: 3
+- ref:
+    seq: 396
+    marker_id: KR3eu001_jc_396-d40.d2d7
+    span:
+    - body
+    - 9685
+    - 10016
+  label: 冷熱痢附論
+  type: section
+  level: 3
+- ref:
+    seq: 396
+    marker_id: KR3eu001_jc_396-d40.d2d8
+    span:
+    - body
+    - 10016
+    - 13265
+  label: 冷痢附論
+  type: section
+  level: 3
+- ref:
+    seq: 397
+    marker_id: KR3eu001_jc_397-d41.h1s1
+    span:
+    - body
+    - 0
+    - 13974
+  label: 卷三百九十七
+  type: section
+  level: 1
+- ref:
+    seq: 397
+    marker_id: KR3eu001_jc_397-d41d2
+    span:
+    - body
+    - 6
+    - 13974
+  label: 嬰孩下痢門
+  type: section
+  level: 2
+- ref:
+    seq: 397
+    marker_id: KR3eu001_jc_397-d41.d2d2
+    span:
+    - body
+    - 11
+    - 2648
+  label: 熱痢附論
+  type: section
+  level: 3
+- ref:
+    seq: 397
+    marker_id: KR3eu001_jc_397-d41.d2d3
+    span:
+    - body
+    - 2648
+    - 8183
+  label: 赤白痢附論
+  type: section
+  level: 3
+- ref:
+    seq: 397
+    marker_id: KR3eu001_jc_397-d41.d2d4
+    span:
+    - body
+    - 8183
+    - 9182
+  label: 久赤白痢附論
+  type: section
+  level: 3
+- ref:
+    seq: 397
+    marker_id: KR3eu001_jc_397-d41.d2d5
+    span:
+    - body
+    - 9182
+    - 9624
+  label: 瀼痢附論
+  type: section
+  level: 3
+- ref:
+    seq: 397
+    marker_id: KR3eu001_jc_397-d41.d2d6
+    span:
+    - body
+    - 9624
+    - 12030
+  label: 血痢附論
+  type: section
+  level: 3
+- ref:
+    seq: 397
+    marker_id: KR3eu001_jc_397-d41.d2d7
+    span:
+    - body
+    - 12030
+    - 13974
+  label: 膿血痢附論
+  type: section
+  level: 3
+- ref:
+    seq: 398
+    marker_id: KR3eu001_jc_398-d42.h1s1
+    span:
+    - body
+    - 0
+    - 21373
+  label: 卷三百九十八
+  type: section
+  level: 1
+- ref:
+    seq: 398
+    marker_id: KR3eu001_jc_398-d42d2
+    span:
+    - body
+    - 6
+    - 21373
+  label: 嬰孩下痢門
+  type: section
+  level: 2
+- ref:
+    seq: 398
+    marker_id: KR3eu001_jc_398-d42.d2d2
+    span:
+    - body
+    - 11
+    - 7418
+  label: 疳痢附論
+  type: section
+  level: 3
+- ref:
+    seq: 398
+    marker_id: KR3eu001_jc_398-d42.d2d3
+    span:
+    - body
+    - 7418
+    - 8126
+  label: 無辜疳痢附論
+  type: section
+  level: 3
+- ref:
+    seq: 398
+    marker_id: KR3eu001_jc_398-d42.d2d4
+    span:
+    - body
+    - 8126
+    - 10589
+  label: 疳痢久不瘥附論
+  type: section
+  level: 3
+- ref:
+    seq: 398
+    marker_id: KR3eu001_jc_398-d42.d2d5
+    span:
+    - body
+    - 10589
+    - 11052
+  label: 疳痢腹脹附論
+  type: section
+  level: 3
+- ref:
+    seq: 398
+    marker_id: KR3eu001_jc_398-d42.d2d6
+    span:
+    - body
+    - 11052
+    - 11582
+  label: 疳痢下部濕䘌附論
+  type: section
+  level: 3
+- ref:
+    seq: 398
+    marker_id: KR3eu001_jc_398-d42.d2d7
+    span:
+    - body
+    - 11582
+    - 12252
+  label: 蠱毒痢附論
+  type: section
+  level: 3
+- ref:
+    seq: 398
+    marker_id: KR3eu001_jc_398-d42.d2d8
+    span:
+    - body
+    - 12252
+    - 15182
+  label: 洞泄注下附論
+  type: section
+  level: 3
+- ref:
+    seq: 398
+    marker_id: KR3eu001_jc_398-d42.d2d9
+    span:
+    - body
+    - 15182
+    - 15775
+  label: 水穀痢附論
+  type: section
+  level: 3
+- ref:
+    seq: 398
+    marker_id: KR3eu001_jc_398-d42.d2d10
+    span:
+    - body
+    - 15775
+    - 16120
+  label: 噤口痢附論
+  type: section
+  level: 3
+- ref:
+    seq: 398
+    marker_id: KR3eu001_jc_398-d42.d2d11
+    span:
+    - body
+    - 16120
+    - 18626
+  label: 下痢煩渴附論
+  type: section
+  level: 3
+- ref:
+    seq: 398
+    marker_id: KR3eu001_jc_398-d42.d2d12
+    span:
+    - body
+    - 18626
+    - 21373
+  label: 脫肛附論
+  type: section
+  level: 3
+- ref:
+    seq: 399
+    marker_id: KR3eu001_jc_399-d43.h1s1
+    span:
+    - body
+    - 0
+    - 15157
+  label: 卷三百九十九
+  type: section
+  level: 1
+- ref:
+    seq: 399
+    marker_id: KR3eu001_jc_399-d43d2
+    span:
+    - body
+    - 6
+    - 15157
+  label: 嬰孩諸疝諸蟲
+  type: section
+  level: 2
+- ref:
+    seq: 399
+    marker_id: KR3eu001_jc_399-d43.d2d2
+    span:
+    - body
+    - 12
+    - 2124
+  label: 諸疝附論
+  type: section
+  level: 3
+- ref:
+    seq: 399
+    marker_id: KR3eu001_jc_399-d43.d2d3
+    span:
+    - body
+    - 2124
+    - 4354
+  label: 陰腫附論
+  type: section
+  level: 3
+- ref:
+    seq: 399
+    marker_id: KR3eu001_jc_399-d43.d2d4
+    span:
+    - body
+    - 4354
+    - 5071
+  label: 偏㿗附論
+  type: section
+  level: 3
+- ref:
+    seq: 399
+    marker_id: KR3eu001_jc_399-d43.d2d5
+    span:
+    - body
+    - 5071
+    - 6448
+  label: 㿗疝附論
+  type: section
+  level: 3
+- ref:
+    seq: 399
+    marker_id: KR3eu001_jc_399-d43.d2d6
+    span:
+    - body
+    - 6448
+    - 11526
+  label: 諸蟲附論
+  type: section
+  level: 3
+- ref:
+    seq: 399
+    marker_id: KR3eu001_jc_399-d43.d2d7
+    span:
+    - body
+    - 11526
+    - 14067
+  label: 蛔蟲附論
+  type: section
+  level: 3
+- ref:
+    seq: 399
+    marker_id: KR3eu001_jc_399-d43.d2d8
+    span:
+    - body
+    - 14067
+    - 14489
+  label: 蟯蟲附論
+  type: section
+  level: 3
+- ref:
+    seq: 399
+    marker_id: KR3eu001_jc_399-d43.d2d9
+    span:
+    - body
+    - 14489
+    - 15157
+  label: 寸白蟲附論
+  type: section
+  level: 3
+- ref:
+    seq: 400
+    marker_id: KR3eu001_jc_400-d44.h1s1
+    span:
+    - body
+    - 0
+    - 9912
+  label: 卷四百
+  type: section
+  level: 1
+- ref:
+    seq: 400
+    marker_id: KR3eu001_jc_400-d44d2
+    span:
+    - body
+    - 3
+    - 9912
+  label: 嬰孩雜病門
+  type: section
+  level: 2
+- ref:
+    seq: 400
+    marker_id: KR3eu001_jc_400-d44.d2d2
+    span:
+    - body
+    - 8
+    - 4782
+  label: 雜病附論
+  type: section
+  level: 3
+- ref:
+    seq: 400
+    marker_id: KR3eu001_jc_400-d44.d2d3
+    span:
+    - body
+    - 4782
+    - 5604
+  label: 魃病附論
+  type: section
+  level: 3
+- ref:
+    seq: 400
+    marker_id: KR3eu001_jc_400-d44.d2d4
+    span:
+    - body
+    - 5604
+    - 6188
+  label: 白虎病附論
+  type: section
+  level: 3
+- ref:
+    seq: 400
+    marker_id: KR3eu001_jc_400-d44.d2d5
+    span:
+    - body
+    - 6188
+    - 8025
+  label: 屍注附論
+  type: section
+  level: 3
+- ref:
+    seq: 400
+    marker_id: KR3eu001_jc_400-d44.d2d6
+    span:
+    - body
+    - 8025
+    - 8831
+  label: 中蠱附論
+  type: section
+  level: 3
+- ref:
+    seq: 400
+    marker_id: KR3eu001_jc_400-d44.d2d7
+    span:
+    - body
+    - 8831
+    - 9912
+  label: 中惡附論
+  type: section
+  level: 3
+- ref:
+    seq: 401
+    marker_id: KR3eu001_jc_401-d45.h1s1
+    span:
+    - body
+    - 0
+    - 11494
+  label: 卷四百一
+  type: section
+  level: 1
+- ref:
+    seq: 401
+    marker_id: KR3eu001_jc_401-d45d2
+    span:
+    - body
+    - 4
+    - 11494
+  label: 嬰孩雜病門
+  type: section
+  level: 2
+- ref:
+    seq: 401
+    marker_id: KR3eu001_jc_401-d45.d2d2
+    span:
+    - body
+    - 9
+    - 3585
+  label: 客忤附論
+  type: section
+  level: 3
+- ref:
+    seq: 401
+    marker_id: KR3eu001_jc_401-d45.d2d3
+    span:
+    - body
+    - 3585
+    - 3746
+  label: 中馬毒附論
+  type: section
+  level: 3
+- ref:
+    seq: 401
+    marker_id: KR3eu001_jc_401-d45.d2d4
+    span:
+    - body
+    - 3746
+    - 4207
+  label: 卒死附論
+  type: section
+  level: 3
+- ref:
+    seq: 401
+    marker_id: KR3eu001_jc_401-d45.d2d5
+    span:
+    - body
+    - 4207
+    - 4536
+  label: 卒腹皮青黑附論
+  type: section
+  level: 3
+- ref:
+    seq: 401
+    marker_id: KR3eu001_jc_401-d45.d2d6
+    span:
+    - body
+    - 4536
+    - 5757
+  label: 五硬五軟附論
+  type: section
+  level: 3
+- ref:
+    seq: 401
+    marker_id: KR3eu001_jc_401-d45.d2d7
+    span:
+    - body
+    - 5757
+    - 6143
+  label: 手拳不展附論
+  type: section
+  level: 3
+- ref:
+    seq: 401
+    marker_id: KR3eu001_jc_401-d45.d2d8
+    span:
+    - body
+    - 6143
+    - 6460
+  label: 腳拳不展附論
+  type: section
+  level: 3
+- ref:
+    seq: 401
+    marker_id: KR3eu001_jc_401-d45.d2d9
+    span:
+    - body
+    - 6460
+    - 7313
+  label: 行遲附論
+  type: section
+  level: 3
+- ref:
+    seq: 401
+    marker_id: KR3eu001_jc_401-d45.d2d10
+    span:
+    - body
+    - 7313
+    - 7583
+  label: 鶴節附論
+  type: section
+  level: 3
+- ref:
+    seq: 401
+    marker_id: KR3eu001_jc_401-d45.d2d11
+    span:
+    - body
+    - 7583
+    - 8503
+  label: 龜背龜胸附論
+  type: section
+  level: 3
+- ref:
+    seq: 401
+    marker_id: KR3eu001_jc_401-d45.d2d12
+    span:
+    - body
+    - 8503
+    - 9506
+  label: 誤吞諸物附論
+  type: section
+  level: 3
+- ref:
+    seq: 401
+    marker_id: KR3eu001_jc_401-d45.d2d13
+    span:
+    - body
+    - 9506
+    - 10587
+  label: 食治諸病附論
+  type: section
+  level: 3
+- ref:
+    seq: 401
+    marker_id: KR3eu001_jc_401-d45.d2d14
+    span:
+    - body
+    - 10587
+    - 11494
+  label: 落床損瘀附論
+  type: section
+  level: 3
+- ref:
+    seq: 402
+    marker_id: KR3eu001_jc_402-d46.h1s1
+    span:
+    - body
+    - 0
+    - 22403
+  label: 卷四百二
+  type: section
+  level: 1
+- ref:
+    seq: 402
+    marker_id: KR3eu001_jc_402-d46d2
+    span:
+    - body
+    - 4
+    - 22403
+  label: 嬰孩痘疹門
+  type: section
+  level: 2
+- ref:
+    seq: 402
+    marker_id: KR3eu001_jc_402-d46.d2d2
+    span:
+    - body
+    - 9
+    - 4292
+  label: 總論
+  type: section
+  level: 3
+- ref:
+    seq: 402
+    marker_id: KR3eu001_jc_402-d46.d2d3
+    span:
+    - body
+    - 4292
+    - 5219
+  label: 治瘡痘法十二事
+  type: section
+  level: 3
+- ref:
+    seq: 402
+    marker_id: KR3eu001_jc_402-d46.d2d4
+    span:
+    - body
+    - 5219
+    - 5522
+  label: 瘡痘避忌者十
+  type: section
+  level: 3
+- ref:
+    seq: 402
+    marker_id: KR3eu001_jc_402-d46.d2d5
+    span:
+    - body
+    - 5522
+    - 5976
+  label: 瘡痘可畏者十
+  type: section
+  level: 3
+- ref:
+    seq: 402
+    marker_id: KR3eu001_jc_402-d46.d2d6
+    span:
+    - body
+    - 5976
+    - 6184
+  label: 論瘡痘約日訣
+  type: section
+  level: 3
+- ref:
+    seq: 402
+    marker_id: KR3eu001_jc_402-d46.d2d7
+    span:
+    - body
+    - 6184
+    - 19299
+  label: 辨瘡疹諸證
+  type: section
+  level: 3
+- ref:
+    seq: 402
+    marker_id: KR3eu001_jc_402-d46.d2d8
+    span:
+    - body
+    - 19299
+    - 22403
+  label: 辨認痘疹斑瘡丹毒證治不同醫者詳察
+  type: section
+  level: 3
+- ref:
+    seq: 403
+    marker_id: KR3eu001_jc_403-d47.h1s1
+    span:
+    - body
+    - 0
+    - 19992
+  label: 卷四百三
+  type: section
+  level: 1
+- ref:
+    seq: 403
+    marker_id: KR3eu001_jc_403-d47d2
+    span:
+    - body
+    - 4
+    - 19992
+  label: 嬰孩痘疹門
+  type: section
+  level: 2
+- ref:
+    seq: 403
+    marker_id: KR3eu001_jc_403-d47.d2d2
+    span:
+    - body
+    - 9
+    - 6924
+  label: 一切痘疹附論
+  type: section
+  level: 3
+- ref:
+    seq: 403
+    marker_id: KR3eu001_jc_403-d47.d2d3
+    span:
+    - body
+    - 6924
+    - 8871
+  label: 瘡疹已出未出附論
+  type: section
+  level: 3
+- ref:
+    seq: 403
+    marker_id: KR3eu001_jc_403-d47.d2d4
+    span:
+    - body
+    - 8871
+    - 10964
+  label: 痘瘡未見方可疏利附論
+  type: section
+  level: 3
+- ref:
+    seq: 403
+    marker_id: KR3eu001_jc_403-d47.d2d5
+    span:
+    - body
+    - 10964
+    - 15298
+  label: 瘡疹出不快附論
+  type: section
+  level: 3
+- ref:
+    seq: 403
+    marker_id: KR3eu001_jc_403-d47.d2d6
+    span:
+    - body
+    - 15298
+    - 16883
+  label: 痘瘡未見方可表發附論
+  type: section
+  level: 3
+- ref:
+    seq: 403
+    marker_id: KR3eu001_jc_403-d47.d2d7
+    span:
+    - body
+    - 16883
+    - 18788
+  label: 瘡疹壯熱煩渴附論
+  type: section
+  level: 3
+- ref:
+    seq: 403
+    marker_id: KR3eu001_jc_403-d47.d2d8
+    span:
+    - body
+    - 18788
+    - 19992
+  label: 瘡疹大盛附論
+  type: section
+  level: 3
+- ref:
+    seq: 404
+    marker_id: KR3eu001_jc_404-d48.h1s1
+    span:
+    - body
+    - 0
+    - 16819
+  label: 卷四百四
+  type: section
+  level: 1
+- ref:
+    seq: 404
+    marker_id: KR3eu001_jc_404-d48d2
+    span:
+    - body
+    - 4
+    - 16819
+  label: 嬰孩痘疹門
+  type: section
+  level: 2
+- ref:
+    seq: 404
+    marker_id: KR3eu001_jc_404-d48.d2d2
+    span:
+    - body
+    - 9
+    - 607
+  label: 瘡疹大小便不通附論
+  type: section
+  level: 3
+- ref:
+    seq: 404
+    marker_id: KR3eu001_jc_404-d48.d2d3
+    span:
+    - body
+    - 607
+    - 4566
+  label: 瘡疹倒靨附論
+  type: section
+  level: 3
+- ref:
+    seq: 404
+    marker_id: KR3eu001_jc_404-d48.d2d4
+    span:
+    - body
+    - 4566
+    - 5714
+  label: 瘡疹發斑附論
+  type: section
+  level: 3
+- ref:
+    seq: 404
+    marker_id: KR3eu001_jc_404-d48.d2d5
+    span:
+    - body
+    - 5714
+    - 6795
+  label: 瘡痘攻咽喉附論
+  type: section
+  level: 3
+- ref:
+    seq: 404
+    marker_id: KR3eu001_jc_404-d48.d2d6
+    span:
+    - body
+    - 6795
+    - 7479
+  label: 瘡疹吐利附論
+  type: section
+  level: 3
+- ref:
+    seq: 404
+    marker_id: KR3eu001_jc_404-d48.d2d7
+    span:
+    - body
+    - 7479
+    - 12953
+  label: 瘡疹入眼附論
+  type: section
+  level: 3
+- ref:
+    seq: 404
+    marker_id: KR3eu001_jc_404-d48.d2d8
+    span:
+    - body
+    - 12953
+    - 13297
+  label: 瘡疹便膿血附論
+  type: section
+  level: 3
+- ref:
+    seq: 404
+    marker_id: KR3eu001_jc_404-d48.d2d9
+    span:
+    - body
+    - 13297
+    - 15505
+  label: 瘡疹後解餘毒附論
+  type: section
+  level: 3
+- ref:
+    seq: 404
+    marker_id: KR3eu001_jc_404-d48.d2d10
+    span:
+    - body
+    - 15505
+    - 16819
+  label: 瘡疹後滅瘢痕附論
+  type: section
+  level: 3
+- ref:
+    seq: 405
+    marker_id: KR3eu001_jc_405-d49.h1s1
+    span:
+    - body
+    - 0
+    - 12834
+  label: 卷四百五
+  type: section
+  level: 1
+- ref:
+    seq: 405
+    marker_id: KR3eu001_jc_405-d49d2
+    span:
+    - body
+    - 4
+    - 12834
+  label: 嬰孩諸瘡腫毒門
+  type: section
+  level: 2
+- ref:
+    seq: 405
+    marker_id: KR3eu001_jc_405-d49.d2d2
+    span:
+    - body
+    - 11
+    - 2780
+  label: 癰疽附論
+  type: section
+  level: 3
+- ref:
+    seq: 405
+    marker_id: KR3eu001_jc_405-d49.d2d3
+    span:
+    - body
+    - 2780
+    - 4276
+  label: 癰瘡附論
+  type: section
+  level: 3
+- ref:
+    seq: 405
+    marker_id: KR3eu001_jc_405-d49.d2d4
+    span:
+    - body
+    - 4276
+    - 5323
+  label: 毒腫附論
+  type: section
+  level: 3
+- ref:
+    seq: 405
+    marker_id: KR3eu001_jc_405-d49.d2d5
+    span:
+    - body
+    - 5323
+    - 6524
+  label: 癤附論
+  type: section
+  level: 3
+- ref:
+    seq: 405
+    marker_id: KR3eu001_jc_405-d49.d2d6
+    span:
+    - body
+    - 6524
+    - 9175
+  label: 瘰癧附論
+  type: section
+  level: 3
+- ref:
+    seq: 405
+    marker_id: KR3eu001_jc_405-d49.d2d7
+    span:
+    - body
+    - 9175
+    - 9672
+  label: 惡核附論
+  type: section
+  level: 3
+- ref:
+    seq: 405
+    marker_id: KR3eu001_jc_405-d49.d2d8
+    span:
+    - body
+    - 9672
+    - 10665
+  label: 癭氣附論
+  type: section
+  level: 3
+- ref:
+    seq: 405
+    marker_id: KR3eu001_jc_405-d49.d2d9
+    span:
+    - body
+    - 10665
+    - 12834
+  label: 風瘙癮疹附論
+  type: section
+  level: 3
+- ref:
+    seq: 406
+    marker_id: KR3eu001_jc_406-d50.h1s1
+    span:
+    - body
+    - 0
+    - 11172
+  label: 卷四百六
+  type: section
+  level: 1
+- ref:
+    seq: 406
+    marker_id: KR3eu001_jc_406-d50d2
+    span:
+    - body
+    - 4
+    - 11172
+  label: 嬰孩諸瘡腫毒門
+  type: section
+  level: 2
+- ref:
+    seq: 406
+    marker_id: KR3eu001_jc_406-d50.d2d2
+    span:
+    - body
+    - 11
+    - 9349
+  label: 五色丹毒附論
+  type: section
+  level: 3
+- ref:
+    seq: 406
+    marker_id: KR3eu001_jc_406-d50.d2d3
+    span:
+    - body
+    - 9349
+    - 11172
+  label: 遊腫赤痛附論
+  type: section
+  level: 3
+- ref:
+    seq: 407
+    marker_id: KR3eu001_jc_407-d51.h1s1
+    span:
+    - body
+    - 0
+    - 10781
+  label: 卷四百七
+  type: section
+  level: 1
+- ref:
+    seq: 407
+    marker_id: KR3eu001_jc_407-d51d2
+    span:
+    - body
+    - 4
+    - 10781
+  label: 嬰孩諸瘡腫毒門
+  type: section
+  level: 2
+- ref:
+    seq: 407
+    marker_id: KR3eu001_jc_407-d51.d2d2
+    span:
+    - body
+    - 11
+    - 721
+  label: 赤瘤附論
+  type: section
+  level: 3
+- ref:
+    seq: 407
+    marker_id: KR3eu001_jc_407-d51.d2d3
+    span:
+    - body
+    - 721
+    - 1164
+  label: 身有赤處附論
+  type: section
+  level: 3
+- ref:
+    seq: 407
+    marker_id: KR3eu001_jc_407-d51.d2d4
+    span:
+    - body
+    - 1164
+    - 1623
+  label: 熛瘡附論
+  type: section
+  level: 3
+- ref:
+    seq: 407
+    marker_id: KR3eu001_jc_407-d51.d2d5
+    span:
+    - body
+    - 1623
+    - 2729
+  label: 疥附論
+  type: section
+  level: 3
+- ref:
+    seq: 407
+    marker_id: KR3eu001_jc_407-d51.d2d6
+    span:
+    - body
+    - 2729
+    - 4220
+  label: 癬附論
+  type: section
+  level: 3
+- ref:
+    seq: 407
+    marker_id: KR3eu001_jc_407-d51.d2d7
+    span:
+    - body
+    - 4220
+    - 5091
+  label: 月蝕瘡附論
+  type: section
+  level: 3
+- ref:
+    seq: 407
+    marker_id: KR3eu001_jc_407-d51.d2d8
+    span:
+    - body
+    - 5091
+    - 5891
+  label: 熱瘡附論
+  type: section
+  level: 3
+- ref:
+    seq: 407
+    marker_id: KR3eu001_jc_407-d51.d2d9
+    span:
+    - body
+    - 5891
+    - 6347
+  label: 臍中瘡附論
+  type: section
+  level: 3
+- ref:
+    seq: 407
+    marker_id: KR3eu001_jc_407-d51.d2d10
+    span:
+    - body
+    - 6347
+    - 7125
+  label: 凍爛瘡附論
+  type: section
+  level: 3
+- ref:
+    seq: 407
+    marker_id: KR3eu001_jc_407-d51.d2d11
+    span:
+    - body
+    - 7125
+    - 7629
+  label: 陰瘡附論
+  type: section
+  level: 3
+- ref:
+    seq: 407
+    marker_id: KR3eu001_jc_407-d51.d2d12
+    span:
+    - body
+    - 7629
+    - 9538
+  label: 惡瘡附論
+  type: section
+  level: 3
+- ref:
+    seq: 407
+    marker_id: KR3eu001_jc_407-d51.d2d13
+    span:
+    - body
+    - 9538
+    - 9858
+  label: 魚臍瘡附論
+  type: section
+  level: 3
+- ref:
+    seq: 407
+    marker_id: KR3eu001_jc_407-d51.d2d14
+    span:
+    - body
+    - 9858
+    - 10210
+  label: 浸淫瘡附論
+  type: section
+  level: 3
+- ref:
+    seq: 407
+    marker_id: KR3eu001_jc_407-d51.d2d15
+    span:
+    - body
+    - 10210
+    - 10781
+  label: 漆瘡附論
+  type: section
+  level: 3
+- ref:
+    seq: 408
+    marker_id: KR3eu001_jc_408-d52.h1s1
+    span:
+    - body
+    - 0
+    - 10242
+  label: 卷四百八
+  type: section
+  level: 1
+- ref:
+    seq: 408
+    marker_id: KR3eu001_jc_408-d52d2
+    span:
+    - body
+    - 4
+    - 10242
+  label: 嬰孩諸瘡腫毒門
+  type: section
+  level: 2
+- ref:
+    seq: 408
+    marker_id: KR3eu001_jc_408-d52.d2d2
+    span:
+    - body
+    - 11
+    - 344
+  label: 王爛瘡附論
+  type: section
+  level: 3
+- ref:
+    seq: 408
+    marker_id: KR3eu001_jc_408-d52.d2d3
+    span:
+    - body
+    - 344
+    - 2238
+  label: 頭面身體生瘡附論
+  type: section
+  level: 3
+- ref:
+    seq: 408
+    marker_id: KR3eu001_jc_408-d52.d2d4
+    span:
+    - body
+    - 2238
+    - 2556
+  label: 蠼螋繞腰腹成瘡附論
+  type: section
+  level: 3
+- ref:
+    seq: 408
+    marker_id: KR3eu001_jc_408-d52.d2d5
+    span:
+    - body
+    - 2556
+    - 2807
+  label: 代指附論
+  type: section
+  level: 3
+- ref:
+    seq: 408
+    marker_id: KR3eu001_jc_408-d52.d2d6
+    span:
+    - body
+    - 2807
+    - 3158
+  label: 疿瘡附論
+  type: section
+  level: 3
+- ref:
+    seq: 408
+    marker_id: KR3eu001_jc_408-d52.d2d7
+    span:
+    - body
+    - 3158
+    - 4224
+  label: 湯火瘡附論
+  type: section
+  level: 3
+- ref:
+    seq: 408
+    marker_id: KR3eu001_jc_408-d52.d2d8
+    span:
+    - body
+    - 4224
+    - 4586
+  label: 瘑瘡附論
+  type: section
+  level: 3
+- ref:
+    seq: 408
+    marker_id: KR3eu001_jc_408-d52.d2d9
+    span:
+    - body
+    - 4586
+    - 5697
+  label: 白禿瘡附論
+  type: section
+  level: 3
+- ref:
+    seq: 408
+    marker_id: KR3eu001_jc_408-d52.d2d10
+    span:
+    - body
+    - 5697
+    - 6458
+  label: 瘻瘡附論
+  type: section
+  level: 3
+- ref:
+    seq: 408
+    marker_id: KR3eu001_jc_408-d52.d2d11
+    span:
+    - body
+    - 6458
+    - 6928
+  label: 疣目瘡附論
+  type: section
+  level: 3
+- ref:
+    seq: 408
+    marker_id: KR3eu001_jc_408-d52.d2d12
+    span:
+    - body
+    - 6928
+    - 9367
+  label: 諸瘡附論
+  type: section
+  level: 3
+- ref:
+    seq: 408
+    marker_id: KR3eu001_jc_408-d52.d2d13
+    span:
+    - body
+    - 9367
+    - 10242
+  label: 諸蟲咬傷
+  type: section
+  level: 3
+hash: sha256:f7ecf4e454684be31a45d13530851e4d9126f08c8397aad9cb4070e4e9bf6d9e
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
